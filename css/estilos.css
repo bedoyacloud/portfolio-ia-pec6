@@ -39,6 +39,9 @@
   --color-error: #f87171;
   --color-ok: #4ade80;
   --color-header: rgb(11 18 32 / 0.85);
+  --color-tag-fondo: rgb(56 189 248 / 0.12);
+  --color-texto-imagen: #ffffff;
+  --color-texto-vilu: #2b1e1a;
 
   /* Degradados de las capturas de proyecto */
   --grad-vilu: linear-gradient(135deg, #c2634b, #f3dcd2);
@@ -510,12 +513,12 @@ h3,
   place-items: center;
   aspect-ratio: 16 / 10;
   background: var(--grad-buses);
-  color: #ffffff;
+  color: var(--color-texto-imagen);
   font-family: var(--fuente-mono);
   font-size: 0.875rem;
 }
 
-.project-card__image--vilu { background: var(--grad-vilu); color: #2b1e1a; }
+.project-card__image--vilu { background: var(--grad-vilu); color: var(--color-texto-vilu); }
 .project-card__image--vps { background: var(--grad-vps); }
 .project-card__image--chatbot { background: var(--grad-chatbot); }
 .project-card__image--restaurante { background: var(--grad-restaurante); }
@@ -542,7 +545,7 @@ h3,
 .tag {
   padding: 0.25rem 0.625rem;
   border-radius: 62rem;
-  background-color: rgb(56 189 248 / 0.12);
+  background-color: var(--color-tag-fondo);
   color: var(--color-enlace);
   font-family: var(--fuente-mono);
   font-size: 0.75rem;
@@ -695,7 +698,7 @@ h3,
   margin-top: 2.5rem;
   border-radius: 1.25rem;
   background: var(--grad-vilu);
-  color: #2b1e1a;
+  color: var(--color-texto-vilu);
   font-family: var(--fuente-mono);
 }
 
