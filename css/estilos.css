@@ -969,7 +969,7 @@ h3,
 .footer__link {
   display: inline-flex;
   align-items: center;
-  min-height: 2.25rem;
+  min-height: var(--tactil-minimo);
   color: var(--color-texto-2);
 }
 
@@ -1026,8 +1026,9 @@ h3,
   }
 }
 
-/* Móvil (hasta 760 px): menú desplegable con botón ☰ */
-@media (max-width: 760px) {
+/* Hasta 900 px: menú desplegable con botón ☰
+   (con 5 enlaces, el botón «Hablemos» y el de tema, el menú no cabe en una fila en tablets de 768 px) */
+@media (max-width: 900px) {
   .header__menu-btn {
     display: inline-grid;
   }
@@ -1039,8 +1040,8 @@ h3,
   .nav {
     position: absolute;
     top: 100%;
-    left: calc(-1 * var(--margen-lateral));
-    right: calc(-1 * var(--margen-lateral));
+    left: 0;
+    right: 0;
     display: none;
     padding: 0.5rem var(--margen-lateral) 1rem;
     border-bottom: 0.0625rem solid var(--color-borde);
