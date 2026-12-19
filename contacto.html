@@ -4,74 +4,170 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Contacto · Carlos Bedoya · Desarrollo web en Sevilla</title>
-  <meta name="description" content="Contacta con Carlos Bedoya para tu proyecto web.">
+  <meta name="description" content="Contacta con Carlos Bedoya para tu proyecto web en Sevilla. Respuesta en menos de 24 horas.">
+
+  <!-- Open Graph: cómo se ve el enlace al compartirlo -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:title" content="Contacto · Carlos Bedoya">
+  <meta property="og:description" content="Contacta con Carlos Bedoya para tu proyecto web en Sevilla. Respuesta en menos de 24 horas.">
+  <meta property="og:image" content="images/og-image.png">
+
+  <!-- Favicon -->
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+
+  <!-- Tipografías: Inter (textos) y JetBrains Mono (detalles técnicos) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;600;700&amp;display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <!-- HEADER (se repite en todas las páginas) -->
   <header class="header">
-    <div class="contenedor header__in">
-      <a href="index.html" class="logo">carlos<span>.</span>bedoya</a>
-      <nav><ul class="menu"><li><a href="index.html">Inicio</a></li><li><a href="servicios.html">Servicios</a></li><li><a href="proyectos.html">Proyectos</a></li><li><a href="contacto.html" class="activo">Contacto</a></li></ul></nav>
-      <div class="acciones">
-        <button class="tema" aria-label="Cambiar modo claro u oscuro">☀</button>
-        <a href="contacto.html" class="boton boton--primario">Hablemos</a>
-        <button class="boton-menu" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <div class="container header__inner">
+      <a class="header__logo" href="index.html" aria-label="Carlos Bedoya, ir al inicio">carlos<span>.</span>bedoya</a>
+
+      <nav class="nav" id="menu-principal" aria-label="Menú principal">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html">Inicio</a></li>
+          <li><a class="nav__link" href="servicios.html">Servicios</a></li>
+          <li><a class="nav__link" href="proyectos.html">Proyectos</a></li>
+          <li><a class="nav__link" href="sobre-mi.html">Sobre mí</a></li>
+          <li><a class="nav__link nav__link--active" href="contacto.html" aria-current="page">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <button class="icon-btn header__theme" type="button" aria-label="Activar modo claro">☀</button>
+        <a class="btn btn--primary header__cta" href="contacto.html">Hablemos</a>
+        <button class="icon-btn header__menu-btn" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal">☰</button>
       </div>
     </div>
   </header>
-  <main>
-    <section class="cabecera-pagina"><div class="contenedor"><span class="etiqueta">// Contacto</span><h1>Hablemos de tu proyecto</h1><p class="subtitulo">Respondo en menos de 24 horas. Si es urgente, escríbeme por WhatsApp.</p></div></section>
-    <section class="seccion"><div class="contenedor contacto">
-      <form id="form-contacto" class="formulario" novalidate>
-        <div class="grid-2">
-          <div class="campo"><label for="nombre">Nombre</label><input id="nombre" name="nombre" placeholder="Tu nombre"></div>
-          <div class="campo"><label for="email">Email</label><input id="email" name="email" type="email" placeholder="tu@correo.com"></div>
+
+  <main id="contenido">
+
+    <!-- CABECERA DE LA PÁGINA -->
+    <section class="page-head">
+      <div class="container">
+        <p class="eyebrow">// Contacto</p>
+        <h1 class="page-head__title">Hablemos de tu proyecto</h1>
+        <p class="lead">Respondo en menos de 24 horas. Si es urgente, escríbeme por WhatsApp.</p>
+      </div>
+    </section>
+
+    <!-- FORMULARIO + DATOS -->
+    <section class="section" aria-labelledby="form-titulo">
+      <div class="container contact">
+        <form class="form" id="form-contacto" novalidate>
+          <h2 id="form-titulo" class="hero__profile-title form__title">Escríbeme</h2>
+          <div class="form__row">
+            <div class="form__group">
+              <label class="form__label" for="nombre">Nombre</label>
+              <input class="form__input" id="nombre" name="nombre" type="text" autocomplete="name" placeholder="Tu nombre">
+            </div>
+            <div class="form__group">
+              <label class="form__label" for="email">Email</label>
+              <input class="form__input" id="email" name="email" type="email" autocomplete="email" placeholder="tu@correo.com">
+            </div>
+          </div>
+          <div class="form__row">
+            <div class="form__group">
+              <label class="form__label" for="telefono">Teléfono (opcional)</label>
+              <input class="form__input" id="telefono" name="telefono" type="tel" autocomplete="tel" placeholder="600 000 000">
+            </div>
+            <div class="form__group">
+              <label class="form__label" for="tipo">Tipo de proyecto</label>
+              <select class="form__input" id="tipo" name="tipo">
+                <option>Página web</option>
+                <option>Aplicación web</option>
+                <option>Chatbot</option>
+                <option>Infraestructura VPS</option>
+                <option>Formación con IA</option>
+              </select>
+            </div>
+          </div>
+          <div class="form__group">
+            <label class="form__label" for="mensaje">Mensaje</label>
+            <textarea class="form__input form__input--textarea" id="mensaje" name="mensaje" placeholder="Cuéntame tu idea"></textarea>
+          </div>
+          <button class="btn btn--primary" type="submit">Enviar mensaje →</button>
+          <p class="form__message" role="status" aria-live="polite"></p>
+        </form>
+
+        <aside aria-label="Otras formas de contacto">
+          <a class="info-item" href="https://wa.me/34000000000"><span class="info-item__icon" aria-hidden="true">WA</span><span><span class="info-item__label">WhatsApp</span><span class="info-item__value">+34 000 000 000</span></span></a>
+          <a class="info-item" href="mailto:hola@carlosbedoya.dev"><span class="info-item__icon" aria-hidden="true">@</span><span><span class="info-item__label">Email</span><span class="info-item__value">hola@carlosbedoya.dev</span></span></a>
+          <p class="info-item"><span class="info-item__icon" aria-hidden="true">in</span><span><span class="info-item__label">Redes</span><span class="info-item__value">LinkedIn · GitHub</span></span></p>
+          <p class="info-item"><span class="info-item__icon" aria-hidden="true">📍</span><span><span class="info-item__label">Ubicación</span><span class="info-item__value">Sevilla, España</span></span></p>
+          <div class="qr" role="img" aria-label="Espacio para el código QR de la tarjeta de presentación">código QR</div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- DUDAS RÁPIDAS -->
+    <section class="section" aria-labelledby="dudas-titulo">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">// Antes de escribir</p>
+          <h2 id="dudas-titulo">Dudas rápidas</h2>
         </div>
-        <div class="grid-2">
-          <div class="campo"><label for="telefono">Teléfono</label><input id="telefono" name="telefono" placeholder="Opcional"></div>
-          <div class="campo"><label for="tipo">Tipo de proyecto</label><select id="tipo" name="tipo"><option>Página web</option><option>Aplicación web</option><option>Chatbot</option><option>Infraestructura VPS</option><option>Formación con IA</option></select></div>
-        </div>
-        <div class="campo"><label for="mensaje">Mensaje</label><textarea id="mensaje" name="mensaje" placeholder="Cuéntame tu idea"></textarea></div>
-        <button class="boton boton--primario" type="submit">Enviar mensaje →</button>
-        <p class="aviso" role="status"></p>
-      </form>
-      <aside>
-        <a class="dato" href="https://wa.me/34000000000"><span>💬</span><div><small>WhatsApp</small>+34 000 000 000</div></a>
-        <a class="dato" href="mailto:hola@carlosbedoya.dev"><span>✉️</span><div><small>Email</small>hola@carlosbedoya.dev</div></a>
-        <div class="dato"><span>🔗</span><div><small>Redes</small>LinkedIn · GitHub</div></div>
-        <div class="dato"><span>📍</span><div><small>Ubicación</small>Sevilla, España</div></div>
-        <div class="qr">código QR</div>
-      </aside>
-    </div></section>
-    <section class="seccion"><div class="contenedor faq">
-      <div class="cabecera-seccion"><span class="etiqueta">// Antes de escribir</span><h2>Dudas rápidas</h2></div>
-      <details open><summary>¿Trabajas solo en Sevilla?</summary><p>Me reúno en persona en Sevilla y alrededores, y trabajo online con cualquier lugar.</p></details>
-      <details><summary>¿Cómo se paga?</summary><p>50 % al empezar y 50 % al entregar.</p></details>
-      <details><summary>¿Haces mantenimiento?</summary><p>Sí, con un pequeño plan mensual opcional.</p></details>
-    </div></section>
+        <details class="faq__item" open>
+          <summary class="faq__question">¿Trabajas solo en Sevilla?</summary>
+          <p class="faq__answer">Me reúno en persona en Sevilla y alrededores, y trabajo online con cualquier lugar.</p>
+        </details>
+        <details class="faq__item">
+          <summary class="faq__question">¿Cómo se paga?</summary>
+          <p class="faq__answer">50 % al empezar y 50 % al entregar.</p>
+        </details>
+        <details class="faq__item">
+          <summary class="faq__question">¿Haces mantenimiento?</summary>
+          <p class="faq__answer">Sí, con un pequeño plan mensual opcional.</p>
+        </details>
+      </div>
+    </section>
   </main>
+
+  <!-- FOOTER (se repite en todas las páginas) -->
   <footer class="footer">
-    <div class="contenedor">
+    <div class="container">
       <div class="footer__cols">
-        <div>
-          <a href="index.html" class="logo">carlos<span>.</span>bedoya</a>
-          <p style="margin-top:14px; max-width:360px;">Desarrollo web en Sevilla: webs para negocios, aplicaciones, chatbots e infraestructura de bajo coste.</p>
+        <div class="footer__brand">
+          <a class="header__logo" href="index.html">carlos<span>.</span>bedoya</a>
+          <p class="footer__text">Desarrollo web en Sevilla: webs para negocios, aplicaciones, chatbots e infraestructura de bajo coste.</p>
         </div>
+        <nav aria-label="Mapa del sitio">
+          <h2 class="footer__title">Mapa</h2>
+          <ul>
+            <li><a class="footer__link" href="index.html">Inicio</a></li>
+            <li><a class="footer__link" href="servicios.html">Servicios</a></li>
+            <li><a class="footer__link" href="proyectos.html">Proyectos</a></li>
+            <li><a class="footer__link" href="sobre-mi.html">Sobre mí</a></li>
+            <li><a class="footer__link" href="contacto.html">Contacto</a></li>
+          </ul>
+        </nav>
         <div>
-          <h4>Mapa</h4>
-          <ul><li><a href="index.html">Inicio</a></li><li><a href="servicios.html">Servicios</a></li><li><a href="proyectos.html">Proyectos</a></li><li><a href="contacto.html">Contacto</a></li></ul>
-        </div>
-        <div>
-          <h4>Contacto</h4>
-          <ul><li><a href="https://wa.me/34000000000">WhatsApp</a></li><li><a href="mailto:hola@carlosbedoya.dev">Email</a></li><li><a href="#">LinkedIn</a> · <a href="#">GitHub</a></li></ul>
+          <h2 class="footer__title">Contacto</h2>
+          <ul>
+            <li><a class="footer__link" href="https://wa.me/34000000000">WhatsApp</a></li>
+            <li><a class="footer__link" href="mailto:hola@carlosbedoya.dev">Email</a></li>
+            <li><a class="footer__link" href="#">LinkedIn</a></li>
+            <li><a class="footer__link" href="#">GitHub</a></li>
+          </ul>
         </div>
       </div>
-      <div class="footer__base"><span>© 2026 Carlos Bedoya</span><span>Diseñado y desarrollado con ayuda de IA</span></div>
+      <div class="footer__bottom">
+        <p>© <span class="footer__year">2026</span> Carlos Bedoya</p>
+        <p>Diseñado y desarrollado con ayuda de IA</p>
+      </div>
     </div>
   </footer>
+
   <script src="js/main.js"></script>
 </body>
 </html>

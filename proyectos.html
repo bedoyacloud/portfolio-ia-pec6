@@ -4,90 +4,195 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Proyectos · Carlos Bedoya · Desarrollo web en Sevilla</title>
-  <meta name="description" content="Proyectos de desarrollo web, apps, chatbots e infraestructura.">
+  <meta name="description" content="Proyectos de desarrollo web, aplicaciones, chatbots e infraestructura de Carlos Bedoya.">
+
+  <!-- Open Graph: cómo se ve el enlace al compartirlo -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:title" content="Proyectos · Carlos Bedoya">
+  <meta property="og:description" content="Proyectos de desarrollo web, aplicaciones, chatbots e infraestructura de Carlos Bedoya.">
+  <meta property="og:image" content="images/og-image.png">
+
+  <!-- Favicon -->
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+
+  <!-- Tipografías: Inter (textos) y JetBrains Mono (detalles técnicos) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;600;700&amp;display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <!-- HEADER (se repite en todas las páginas) -->
   <header class="header">
-    <div class="contenedor header__in">
-      <a href="index.html" class="logo">carlos<span>.</span>bedoya</a>
-      <nav><ul class="menu"><li><a href="index.html">Inicio</a></li><li><a href="servicios.html">Servicios</a></li><li><a href="proyectos.html" class="activo">Proyectos</a></li><li><a href="contacto.html">Contacto</a></li></ul></nav>
-      <div class="acciones">
-        <button class="tema" aria-label="Cambiar modo claro u oscuro">☀</button>
-        <a href="contacto.html" class="boton boton--primario">Hablemos</a>
-        <button class="boton-menu" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <div class="container header__inner">
+      <a class="header__logo" href="index.html" aria-label="Carlos Bedoya, ir al inicio">carlos<span>.</span>bedoya</a>
+
+      <nav class="nav" id="menu-principal" aria-label="Menú principal">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html">Inicio</a></li>
+          <li><a class="nav__link" href="servicios.html">Servicios</a></li>
+          <li><a class="nav__link nav__link--active" href="proyectos.html" aria-current="page">Proyectos</a></li>
+          <li><a class="nav__link" href="sobre-mi.html">Sobre mí</a></li>
+          <li><a class="nav__link" href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <button class="icon-btn header__theme" type="button" aria-label="Activar modo claro">☀</button>
+        <a class="btn btn--primary header__cta" href="contacto.html">Hablemos</a>
+        <button class="icon-btn header__menu-btn" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal">☰</button>
       </div>
     </div>
   </header>
-  <main>
-    <section class="cabecera-pagina"><div class="contenedor"><span class="etiqueta">// Proyectos</span><h1>Lo que he construido</h1><p class="subtitulo">Proyectos reales y propuestas, del frontend al servidor.</p></div></section>
-    <section class="seccion"><div class="contenedor">
-      <div class="filtros">
-        <button class="chip activo" data-filtro="todos">Todos</button>
-        <button class="chip" data-filtro="webs">Webs</button>
-        <button class="chip" data-filtro="apps">Aplicaciones</button>
-        <button class="chip" data-filtro="chatbots">Chatbots</button>
-        <button class="chip" data-filtro="infra">Infraestructura</button>
+
+  <main id="contenido">
+
+    <!-- CABECERA DE LA PÁGINA -->
+    <section class="page-head">
+      <div class="container">
+        <p class="eyebrow">// Proyectos</p>
+        <h1 class="page-head__title">Lo que he construido</h1>
+        <p class="lead">Proyectos reales y propuestas, del frontend al servidor.</p>
       </div>
-      <div class="grid-3">
-        <article class="card proyecto" data-tipo="webs">
-          <div class="proyecto__imagen proyecto__imagen--b">captura del proyecto</div>
-          <div class="proyecto__cuerpo"><h3>Tienda de pulseras ViLu</h3><p>Tienda visual con catálogo, filtros y pedidos por WhatsApp.</p><div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div><a href="contacto.html" class="boton boton--texto">Ver caso →</a></div>
-        </article>
-        <article class="card proyecto" data-tipo="apps">
-          <div class="proyecto__imagen proyecto__imagen">captura del proyecto</div>
-          <div class="proyecto__cuerpo"><h3>Autobuses Dos Hermanas</h3><p>Propuesta: ubicación de los buses y tiempos de llegada estimados.</p><div class="tags"><span class="tag">JavaScript</span><span class="tag">API</span><span class="tag">Mapas</span></div><a href="contacto.html" class="boton boton--texto">Ver caso →</a></div>
-        </article>
-        <article class="card proyecto" data-tipo="infra">
-          <div class="proyecto__imagen proyecto__imagen--c">captura del proyecto</div>
-          <div class="proyecto__cuerpo"><h3>Servidor VPS de bajo coste</h3><p>Despliegue de webs y bases de datos en Contabo con Docker.</p><div class="tags"><span class="tag">Linux</span><span class="tag">Docker</span><span class="tag">Nginx</span></div><a href="contacto.html" class="boton boton--texto">Ver caso →</a></div>
-        </article>
-        <article class="card proyecto" data-tipo="chatbots">
-          <div class="proyecto__imagen proyecto__imagen--d">captura del proyecto</div>
-          <div class="proyecto__cuerpo"><h3>Chatbot para comercio</h3><p>Respuestas automáticas a preguntas frecuentes de clientes.</p><div class="tags"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">IA</span></div><a href="contacto.html" class="boton boton--texto">Ver caso →</a></div>
-        </article>
-        <article class="card proyecto" data-tipo="webs">
-          <div class="proyecto__imagen proyecto__imagen--e">captura del proyecto</div>
-          <div class="proyecto__cuerpo"><h3>Web para restaurante</h3><p>Carta digital, reservas y ubicación, pensada para móvil.</p><div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JS</span></div><a href="contacto.html" class="boton boton--texto">Ver caso →</a></div>
-        </article>
-        <article class="card proyecto" data-tipo="apps">
-          <div class="proyecto__imagen proyecto__imagen--f">captura del proyecto</div>
-          <div class="proyecto__cuerpo"><h3>Laboratorio de APIs</h3><p>Demos para explicar cómo funcionan las APIs en tiempo real.</p><div class="tags"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">REST</span></div><a href="contacto.html" class="boton boton--texto">Ver caso →</a></div>
-        </article>
+    </section>
+
+    <!-- FILTROS + REJILLA DE PROYECTOS -->
+    <section class="section" aria-labelledby="lista-titulo">
+      <div class="container">
+        <h2 id="lista-titulo" class="section__head">Todos los proyectos</h2>
+        <div class="filters" role="group" aria-label="Filtrar proyectos">
+          <button class="chip chip--active" type="button" data-filtro="todos" aria-pressed="true">Todos</button>
+          <button class="chip" type="button" data-filtro="webs" aria-pressed="false">Webs</button>
+          <button class="chip" type="button" data-filtro="apps" aria-pressed="false">Aplicaciones</button>
+          <button class="chip" type="button" data-filtro="chatbots" aria-pressed="false">Chatbots</button>
+          <button class="chip" type="button" data-filtro="infra" aria-pressed="false">Infraestructura</button>
+        </div>
+        <div class="grid grid--3">
+          <article class="card project-card" data-tipo="webs">
+            <div class="project-card__image project-card__image--vilu" role="img" aria-label="Captura del proyecto Tienda de pulseras ViLu">captura del proyecto</div>
+            <div class="project-card__body">
+              <h3>Tienda de pulseras ViLu</h3>
+              <p class="card__text">Tienda visual con catálogo, filtros, cesta y pedidos por WhatsApp.</p>
+              <ul class="tags" aria-label="Tecnologías"><li class="tag">HTML</li><li class="tag">CSS</li><li class="tag">JavaScript</li></ul>
+              <a class="btn btn--text" href="caso-tienda-vilu.html">Ver caso →</a>
+            </div>
+          </article>
+          <article class="card project-card" data-tipo="apps">
+            <div class="project-card__image" role="img" aria-label="Captura del proyecto Autobuses Dos Hermanas">captura del proyecto</div>
+            <div class="project-card__body">
+              <h3>Autobuses Dos Hermanas</h3>
+              <p class="card__text">Propuesta: ubicación de los buses y tiempos de llegada estimados.</p>
+              <ul class="tags" aria-label="Tecnologías"><li class="tag">JavaScript</li><li class="tag">API</li><li class="tag">Mapas</li></ul>
+              <a class="btn btn--text" href="contacto.html">Pedir información →</a>
+            </div>
+          </article>
+          <article class="card project-card" data-tipo="infra">
+            <div class="project-card__image project-card__image--vps" role="img" aria-label="Captura del proyecto Servidor VPS de bajo coste">captura del proyecto</div>
+            <div class="project-card__body">
+              <h3>Servidor VPS de bajo coste</h3>
+              <p class="card__text">Despliegue de webs y bases de datos en Contabo con Docker.</p>
+              <ul class="tags" aria-label="Tecnologías"><li class="tag">Linux</li><li class="tag">Docker</li><li class="tag">Nginx</li></ul>
+              <a class="btn btn--text" href="contacto.html">Pedir información →</a>
+            </div>
+          </article>
+          <article class="card project-card" data-tipo="chatbots">
+            <div class="project-card__image project-card__image--chatbot" role="img" aria-label="Captura del proyecto Chatbot para comercio">captura del proyecto</div>
+            <div class="project-card__body">
+              <h3>Chatbot para comercio</h3>
+              <p class="card__text">Respuestas automáticas a las preguntas frecuentes de los clientes.</p>
+              <ul class="tags" aria-label="Tecnologías"><li class="tag">Python</li><li class="tag">FastAPI</li><li class="tag">IA</li></ul>
+              <a class="btn btn--text" href="contacto.html">Pedir información →</a>
+            </div>
+          </article>
+          <article class="card project-card" data-tipo="webs">
+            <div class="project-card__image project-card__image--restaurante" role="img" aria-label="Captura del proyecto Web para restaurante">captura del proyecto</div>
+            <div class="project-card__body">
+              <h3>Web para restaurante</h3>
+              <p class="card__text">Carta digital, reservas y ubicación, pensada para el móvil.</p>
+              <ul class="tags" aria-label="Tecnologías"><li class="tag">HTML</li><li class="tag">CSS</li><li class="tag">JavaScript</li></ul>
+              <a class="btn btn--text" href="contacto.html">Pedir información →</a>
+            </div>
+          </article>
+          <article class="card project-card" data-tipo="apps">
+            <div class="project-card__image project-card__image--apis" role="img" aria-label="Captura del proyecto Laboratorio de APIs">captura del proyecto</div>
+            <div class="project-card__body">
+              <h3>Laboratorio de APIs</h3>
+              <p class="card__text">Demos para explicar cómo funcionan las APIs en tiempo real.</p>
+              <ul class="tags" aria-label="Tecnologías"><li class="tag">Python</li><li class="tag">FastAPI</li><li class="tag">REST</li></ul>
+              <a class="btn btn--text" href="contacto.html">Pedir información →</a>
+            </div>
+          </article>
+        </div>
       </div>
-    </div></section>
-    <section class="seccion"><div class="contenedor">
-      <div class="cabecera-seccion"><span class="etiqueta">// Tecnologías</span><h2>Con qué trabajo</h2></div>
-      <div class="grid-3">
-        <article class="card"><h3>Frontend</h3><div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div></article>
-        <article class="card"><h3>Backend</h3><div class="tags"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">APIs REST</span></div></article>
-        <article class="card"><h3>Nube</h3><div class="tags"><span class="tag">VPS Contabo</span><span class="tag">AWS</span><span class="tag">Azure · GCP</span></div></article>
+    </section>
+
+    <!-- TECNOLOGÍAS -->
+    <section class="section" aria-labelledby="tecnologias-titulo">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">// Tecnologías</p>
+          <h2 id="tecnologias-titulo">Con qué trabajo</h2>
+        </div>
+        <div class="grid grid--3">
+          <article class="card"><h3>Frontend</h3><ul class="tags"><li class="tag">HTML</li><li class="tag">CSS</li><li class="tag">JavaScript</li></ul></article>
+          <article class="card"><h3>Backend</h3><ul class="tags"><li class="tag">Python</li><li class="tag">FastAPI</li><li class="tag">APIs REST</li></ul></article>
+          <article class="card"><h3>Nube</h3><ul class="tags"><li class="tag">VPS Contabo</li><li class="tag">AWS</li><li class="tag">Azure · GCP</li></ul></article>
+        </div>
       </div>
-    </div></section>
-    <section class="seccion"><div class="contenedor"><div class="cta"><h2>¿Tu proyecto será el siguiente?</h2><p>Cuéntame qué necesitas y lo vemos juntos.</p><a href="contacto.html" class="boton boton--primario">Hablemos →</a></div></div></section>
+    </section>
+
+    <!-- LLAMADA A LA ACCIÓN -->
+    <section class="section" aria-labelledby="cta-titulo">
+      <div class="container">
+        <div class="cta">
+          <h2 id="cta-titulo">¿Tu proyecto será el siguiente?</h2>
+          <p class="cta__text">Cuéntame qué necesitas y lo vemos juntos.</p>
+          <a class="btn btn--primary" href="contacto.html">Hablemos →</a>
+        </div>
+      </div>
+    </section>
   </main>
+
+  <!-- FOOTER (se repite en todas las páginas) -->
   <footer class="footer">
-    <div class="contenedor">
+    <div class="container">
       <div class="footer__cols">
-        <div>
-          <a href="index.html" class="logo">carlos<span>.</span>bedoya</a>
-          <p style="margin-top:14px; max-width:360px;">Desarrollo web en Sevilla: webs para negocios, aplicaciones, chatbots e infraestructura de bajo coste.</p>
+        <div class="footer__brand">
+          <a class="header__logo" href="index.html">carlos<span>.</span>bedoya</a>
+          <p class="footer__text">Desarrollo web en Sevilla: webs para negocios, aplicaciones, chatbots e infraestructura de bajo coste.</p>
         </div>
+        <nav aria-label="Mapa del sitio">
+          <h2 class="footer__title">Mapa</h2>
+          <ul>
+            <li><a class="footer__link" href="index.html">Inicio</a></li>
+            <li><a class="footer__link" href="servicios.html">Servicios</a></li>
+            <li><a class="footer__link" href="proyectos.html">Proyectos</a></li>
+            <li><a class="footer__link" href="sobre-mi.html">Sobre mí</a></li>
+            <li><a class="footer__link" href="contacto.html">Contacto</a></li>
+          </ul>
+        </nav>
         <div>
-          <h4>Mapa</h4>
-          <ul><li><a href="index.html">Inicio</a></li><li><a href="servicios.html">Servicios</a></li><li><a href="proyectos.html">Proyectos</a></li><li><a href="contacto.html">Contacto</a></li></ul>
-        </div>
-        <div>
-          <h4>Contacto</h4>
-          <ul><li><a href="https://wa.me/34000000000">WhatsApp</a></li><li><a href="mailto:hola@carlosbedoya.dev">Email</a></li><li><a href="#">LinkedIn</a> · <a href="#">GitHub</a></li></ul>
+          <h2 class="footer__title">Contacto</h2>
+          <ul>
+            <li><a class="footer__link" href="https://wa.me/34000000000">WhatsApp</a></li>
+            <li><a class="footer__link" href="mailto:hola@carlosbedoya.dev">Email</a></li>
+            <li><a class="footer__link" href="#">LinkedIn</a></li>
+            <li><a class="footer__link" href="#">GitHub</a></li>
+          </ul>
         </div>
       </div>
-      <div class="footer__base"><span>© 2026 Carlos Bedoya</span><span>Diseñado y desarrollado con ayuda de IA</span></div>
+      <div class="footer__bottom">
+        <p>© <span class="footer__year">2026</span> Carlos Bedoya</p>
+        <p>Diseñado y desarrollado con ayuda de IA</p>
+      </div>
     </div>
   </footer>
+
   <script src="js/main.js"></script>
 </body>
 </html>

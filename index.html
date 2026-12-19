@@ -4,154 +4,301 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Inicio · Carlos Bedoya · Desarrollo web en Sevilla</title>
-  <meta name="description" content="Creo webs, aplicaciones y chatbots para negocios de Sevilla.">
+  <meta name="description" content="Creo webs, aplicaciones y chatbots para negocios de Sevilla. Precios claros desde 300 €.">
+
+  <!-- Open Graph: cómo se ve el enlace al compartirlo -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:title" content="Inicio · Carlos Bedoya">
+  <meta property="og:description" content="Creo webs, aplicaciones y chatbots para negocios de Sevilla. Precios claros desde 300 €.">
+  <meta property="og:image" content="images/og-image.png">
+
+  <!-- Favicon -->
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+
+  <!-- Tipografías: Inter (textos) y JetBrains Mono (detalles técnicos) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;600;700&amp;display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <!-- HEADER (se repite en todas las páginas) -->
   <header class="header">
-    <div class="contenedor header__in">
-      <a href="index.html" class="logo">carlos<span>.</span>bedoya</a>
-      <nav><ul class="menu"><li><a href="index.html" class="activo">Inicio</a></li><li><a href="servicios.html">Servicios</a></li><li><a href="proyectos.html">Proyectos</a></li><li><a href="contacto.html">Contacto</a></li></ul></nav>
-      <div class="acciones">
-        <button class="tema" aria-label="Cambiar modo claro u oscuro">☀</button>
-        <a href="contacto.html" class="boton boton--primario">Hablemos</a>
-        <button class="boton-menu" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <div class="container header__inner">
+      <a class="header__logo" href="index.html" aria-label="Carlos Bedoya, ir al inicio">carlos<span>.</span>bedoya</a>
+
+      <nav class="nav" id="menu-principal" aria-label="Menú principal">
+        <ul class="nav__list">
+          <li><a class="nav__link nav__link--active" href="index.html" aria-current="page">Inicio</a></li>
+          <li><a class="nav__link" href="servicios.html">Servicios</a></li>
+          <li><a class="nav__link" href="proyectos.html">Proyectos</a></li>
+          <li><a class="nav__link" href="sobre-mi.html">Sobre mí</a></li>
+          <li><a class="nav__link" href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <button class="icon-btn header__theme" type="button" aria-label="Activar modo claro">☀</button>
+        <a class="btn btn--primary header__cta" href="contacto.html">Hablemos</a>
+        <button class="icon-btn header__menu-btn" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal">☰</button>
       </div>
     </div>
   </header>
-  <main>
+
+  <main id="contenido">
     <!-- 1. HERO -->
-    <section class="hero">
-      <div class="contenedor hero__grid">
+    <section class="hero" aria-labelledby="hero-titulo">
+      <div class="container hero__grid">
         <div>
-          <span class="etiqueta">// Desarrollador web en Sevilla</span>
-          <h1>Creo webs y apps para <span class="resaltado">{negocios}</span> que quieren crecer</h1>
-          <p>Desde una web sencilla para tu comercio hasta aplicaciones, chatbots y servidores propios a bajo coste.</p>
-          <div class="hero__botones">
-            <a href="contacto.html" class="boton boton--primario">Hablemos →</a>
-            <a href="proyectos.html" class="boton boton--secundario">Ver proyectos</a>
+          <p class="eyebrow">// Desarrollador web en Sevilla</p>
+          <h1 id="hero-titulo">Creo webs y apps para <span class="hero__title-code">{negocios}</span> que quieren crecer</h1>
+          <p class="hero__text">Desde una web sencilla para tu comercio hasta aplicaciones, chatbots y servidores propios a bajo coste.</p>
+          <div class="hero__buttons">
+            <a class="btn btn--primary" href="contacto.html">Hablemos →</a>
+            <a class="btn btn--secondary" href="proyectos.html">Ver proyectos</a>
           </div>
         </div>
-        <div class="perfiles">
-          <div class="perfil"><code>&lt;html&gt;<br>&nbsp;&nbsp;css { }<br>&nbsp;&nbsp;js( )</code><div><h3>Webs y apps</h3><p class="subtitulo" style="font-size:15px">Lo que ve tu cliente.</p></div></div>
-          <div class="perfil"><code>$ docker up<br>GET /api/v1<br>200 OK</code><div><h3>Backend e infraestructura</h3><p class="subtitulo" style="font-size:15px">Lo que hace que funcione.</p></div></div>
+        <div class="hero__profiles">
+          <article class="profile-card">
+            <p class="profile-card__code" aria-hidden="true">&lt;html&gt;
+  css { }
+  js( )</p>
+            <div>
+              <h2 class="hero__profile-title">Webs y apps</h2>
+              <p class="profile-card__text">Lo que ve tu cliente.</p>
+            </div>
+          </article>
+          <article class="profile-card profile-card--desplazada">
+            <p class="profile-card__code" aria-hidden="true">$ docker up
+GET /api/v1
+200 OK</p>
+            <div>
+              <h2 class="hero__profile-title">Backend e infraestructura</h2>
+              <p class="profile-card__text">Lo que hace que funcione.</p>
+            </div>
+          </article>
         </div>
       </div>
     </section>
 
     <!-- 2. SERVICIOS -->
-    <section class="seccion">
-      <div class="contenedor">
-        <div class="cabecera-seccion"><span class="etiqueta">// Servicios</span><h2>Qué puedo hacer por ti</h2></div>
-        <div class="grid-4">
-        <article class="card"><div class="card__icono">🖥️</div><h3>Páginas web</h3><p>Webs rápidas y adaptadas al móvil para comercios y autónomos.</p></article>
-        <article class="card"><div class="card__icono">⚙️</div><h3>Aplicaciones web</h3><p>Herramientas a medida: reservas, pedidos, paneles de gestión.</p></article>
-        <article class="card"><div class="card__icono">💬</div><h3>Chatbots</h3><p>Atención automática en tu web o WhatsApp, 24 horas.</p></article>
-        <article class="card"><div class="card__icono">🗄️</div><h3>Infraestructura VPS</h3><p>Servidores de bajo coste en Contabo, seguros y con copias.</p></article>
+    <section class="section" aria-labelledby="servicios-titulo">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">// Servicios</p>
+          <h2 id="servicios-titulo">Qué puedo hacer por ti</h2>
+        </div>
+        <div class="grid">
+          <article class="card">
+            <p class="card__icon" aria-hidden="true">&lt;/&gt;</p>
+            <h3>Páginas web</h3>
+            <p class="card__text">Webs rápidas y adaptadas al móvil para comercios y autónomos.</p>
+          </article>
+          <article class="card">
+            <p class="card__icon" aria-hidden="true">{ }</p>
+            <h3>Aplicaciones web</h3>
+            <p class="card__text">Herramientas a medida: reservas, pedidos y paneles de gestión.</p>
+          </article>
+          <article class="card">
+            <p class="card__icon" aria-hidden="true">&gt;_</p>
+            <h3>Chatbots</h3>
+            <p class="card__text">Atención automática en tu web o en WhatsApp, las 24 horas.</p>
+          </article>
+          <article class="card">
+            <p class="card__icon" aria-hidden="true">[ ]</p>
+            <h3>Infraestructura VPS</h3>
+            <p class="card__text">Servidores de bajo coste en Contabo, seguros y con copias.</p>
+          </article>
         </div>
       </div>
     </section>
 
     <!-- 3. PAQUETES -->
-    <section class="seccion">
-      <div class="contenedor">
-        <div class="cabecera-seccion"><span class="etiqueta">// Paquetes</span><h2>Precios claros, sin sorpresas</h2></div>
-        <div class="grid-3">
-        <article class="card precio">
-          <h3>Web básica</h3><div class="precio__cantidad">300 €</div><span class="subtitulo" style="margin:0;font-size:15px">Para empezar a estar en internet</span>
-          <ul><li>1 página con secciones</li><li>Adaptada a móvil</li><li>Botón de WhatsApp</li><li>Entrega en 1 semana</li></ul>
-          <a href="contacto.html" class="boton boton--secundario">Lo quiero</a>
-        </article>
-        <article class="card precio precio--destacado">
-          <span class="precio__badge">MÁS PEDIDO</span>
-          <h3>Web completa</h3><div class="precio__cantidad">500 €</div><span class="subtitulo" style="margin:0;font-size:15px">Para negocios que quieren crecer</span>
-          <ul><li>Hasta 5 páginas</li><li>Formulario de contacto</li><li>Dominio y hosting 1 año</li><li>SEO básico</li></ul>
-          <a href="contacto.html" class="boton boton--primario">Lo quiero</a>
-        </article>
-        <article class="card precio">
-          <h3>Formación con IA</h3><div class="precio__cantidad">Por horas</div><span class="subtitulo" style="margin:0;font-size:15px">Aprende a crear tu propia web</span>
-          <ul><li>Clases 1 a 1</li><li>Tu web hecha al final</li><li>Herramientas de IA paso a paso</li><li>Presencial en Sevilla u online</li></ul>
-          <a href="contacto.html" class="boton boton--secundario">Más información</a>
-        </article>
+    <section class="section" aria-labelledby="paquetes-titulo">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">// Paquetes</p>
+          <h2 id="paquetes-titulo">Precios claros, sin sorpresas</h2>
+        </div>
+        <div class="grid grid--3">
+          <article class="card price-card">
+            <h3>Web básica</h3>
+            <p class="price-card__amount">300 €</p>
+            <p class="price-card__subtitle">Para empezar a estar en internet</p>
+            <ul class="price-card__list">
+              <li class="price-card__item">1 página con secciones</li>
+              <li class="price-card__item">Adaptada a móvil</li>
+              <li class="price-card__item">Botón de WhatsApp</li>
+              <li class="price-card__item">Entrega en 1 semana</li>
+            </ul>
+            <a class="btn btn--secondary btn--bloque" href="contacto.html">Lo quiero</a>
+          </article>
+          <article class="card price-card price-card--featured">
+            <p class="price-card__badge">MÁS PEDIDO</p>
+            <h3>Web completa</h3>
+            <p class="price-card__amount">500 €</p>
+            <p class="price-card__subtitle">Para negocios que quieren crecer</p>
+            <ul class="price-card__list">
+              <li class="price-card__item">Hasta 5 páginas</li>
+              <li class="price-card__item">Formulario de contacto</li>
+              <li class="price-card__item">Dominio y hosting 1 año</li>
+              <li class="price-card__item">SEO básico</li>
+            </ul>
+            <a class="btn btn--primary btn--bloque" href="contacto.html">Lo quiero</a>
+          </article>
+          <article class="card price-card">
+            <h3>Formación con IA</h3>
+            <p class="price-card__amount">Por horas</p>
+            <p class="price-card__subtitle">Aprende a crear tu propia web</p>
+            <ul class="price-card__list">
+              <li class="price-card__item">Clases 1 a 1</li>
+              <li class="price-card__item">Tu web hecha al final</li>
+              <li class="price-card__item">Herramientas de IA paso a paso</li>
+              <li class="price-card__item">En Sevilla u online</li>
+            </ul>
+            <a class="btn btn--secondary btn--bloque" href="contacto.html">Más información</a>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- 4. PROYECTOS -->
-    <section class="seccion">
-      <div class="contenedor">
-        <div class="cabecera-seccion"><span class="etiqueta">// Proyectos</span><h2>Trabajos destacados</h2></div>
-        <div class="grid-3">
-        <article class="card proyecto" data-tipo="webs">
-          <div class="proyecto__imagen proyecto__imagen--b">captura del proyecto</div>
-          <div class="proyecto__cuerpo"><h3>Tienda de pulseras ViLu</h3><p>Tienda visual con catálogo, filtros y pedidos por WhatsApp.</p><div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div><a href="contacto.html" class="boton boton--texto">Ver caso →</a></div>
-        </article>
-        <article class="card proyecto" data-tipo="apps">
-          <div class="proyecto__imagen proyecto__imagen">captura del proyecto</div>
-          <div class="proyecto__cuerpo"><h3>Autobuses Dos Hermanas</h3><p>Propuesta: ubicación de los buses y tiempos de llegada estimados.</p><div class="tags"><span class="tag">JavaScript</span><span class="tag">API</span><span class="tag">Mapas</span></div><a href="contacto.html" class="boton boton--texto">Ver caso →</a></div>
-        </article>
-        <article class="card proyecto" data-tipo="infra">
-          <div class="proyecto__imagen proyecto__imagen--c">captura del proyecto</div>
-          <div class="proyecto__cuerpo"><h3>Servidor VPS de bajo coste</h3><p>Despliegue de webs y bases de datos en Contabo con Docker.</p><div class="tags"><span class="tag">Linux</span><span class="tag">Docker</span><span class="tag">Nginx</span></div><a href="contacto.html" class="boton boton--texto">Ver caso →</a></div>
-        </article>
+    <!-- 4. PROYECTOS DESTACADOS -->
+    <section class="section" aria-labelledby="proyectos-titulo">
+      <div class="container">
+        <div class="section__head section__head--fila">
+          <div>
+            <p class="eyebrow">// Proyectos</p>
+            <h2 id="proyectos-titulo">Trabajos destacados</h2>
+          </div>
+          <a class="btn btn--secondary" href="proyectos.html">Ver todos los proyectos</a>
         </div>
-        <p style="margin-top:32px"><a href="proyectos.html" class="boton boton--secundario">Ver todos los proyectos</a></p>
+        <div class="grid grid--3">
+          <article class="card project-card" data-tipo="webs">
+            <div class="project-card__image project-card__image--vilu" role="img" aria-label="Captura del proyecto Tienda de pulseras ViLu">captura del proyecto</div>
+            <div class="project-card__body">
+              <h3>Tienda de pulseras ViLu</h3>
+              <p class="card__text">Tienda visual con catálogo, filtros, cesta y pedidos por WhatsApp.</p>
+              <ul class="tags" aria-label="Tecnologías"><li class="tag">HTML</li><li class="tag">CSS</li><li class="tag">JavaScript</li></ul>
+              <a class="btn btn--text" href="caso-tienda-vilu.html">Ver caso →</a>
+            </div>
+          </article>
+          <article class="card project-card" data-tipo="apps">
+            <div class="project-card__image" role="img" aria-label="Captura del proyecto Autobuses Dos Hermanas">captura del proyecto</div>
+            <div class="project-card__body">
+              <h3>Autobuses Dos Hermanas</h3>
+              <p class="card__text">Propuesta: ubicación de los buses y tiempos de llegada estimados.</p>
+              <ul class="tags" aria-label="Tecnologías"><li class="tag">JavaScript</li><li class="tag">API</li><li class="tag">Mapas</li></ul>
+              <a class="btn btn--text" href="contacto.html">Pedir información →</a>
+            </div>
+          </article>
+          <article class="card project-card" data-tipo="infra">
+            <div class="project-card__image project-card__image--vps" role="img" aria-label="Captura del proyecto Servidor VPS de bajo coste">captura del proyecto</div>
+            <div class="project-card__body">
+              <h3>Servidor VPS de bajo coste</h3>
+              <p class="card__text">Despliegue de webs y bases de datos en Contabo con Docker.</p>
+              <ul class="tags" aria-label="Tecnologías"><li class="tag">Linux</li><li class="tag">Docker</li><li class="tag">Nginx</li></ul>
+              <a class="btn btn--text" href="contacto.html">Pedir información →</a>
+            </div>
+          </article>
+        </div>
       </div>
     </section>
 
-    <!-- 5. PROCESO -->
-    <section class="seccion">
-      <div class="contenedor">
-        <div class="cabecera-seccion"><span class="etiqueta">// Cómo trabajo</span><h2>De la idea a tu web en 4 pasos</h2></div>
-        <div class="grid-4">
-          <article class="card"><span class="paso__num">01</span><h3>Hablamos</h3><p>Me cuentas tu negocio y lo que necesitas.</p></article>
-          <article class="card"><span class="paso__num">02</span><h3>Propuesta</h3><p>Te envío un plan con precio y plazos.</p></article>
-          <article class="card"><span class="paso__num">03</span><h3>Desarrollo</h3><p>Construyo la web y te enseño los avances.</p></article>
-          <article class="card"><span class="paso__num">04</span><h3>Entrega</h3><p>La publicamos y te explico cómo usarla.</p></article>
+    <!-- 5. CÓMO TRABAJO -->
+    <section class="section" aria-labelledby="proceso-titulo">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">// Cómo trabajo</p>
+          <h2 id="proceso-titulo">De la idea a tu web en 4 pasos</h2>
         </div>
+        <ol class="grid">
+          <li class="card"><span class="step__number">01</span><h3>Hablamos</h3><p class="card__text">Me cuentas tu negocio y lo que necesitas.</p></li>
+          <li class="card"><span class="step__number">02</span><h3>Propuesta</h3><p class="card__text">Te envío un plan con precio y plazos.</p></li>
+          <li class="card"><span class="step__number">03</span><h3>Desarrollo</h3><p class="card__text">Construyo la web y te enseño los avances.</p></li>
+          <li class="card"><span class="step__number">04</span><h3>Entrega</h3><p class="card__text">La publicamos y te explico cómo usarla.</p></li>
+        </ol>
       </div>
     </section>
 
     <!-- 6. PREGUNTAS FRECUENTES -->
-    <section class="seccion">
-      <div class="contenedor faq">
-        <div class="cabecera-seccion"><span class="etiqueta">// FAQ</span><h2>Preguntas frecuentes</h2></div>
-        <details open><summary>¿Cuánto tarda una web?</summary><p>Una web básica, alrededor de una semana. Una web completa, entre dos y tres semanas.</p></details>
-        <details><summary>¿Qué incluye cada paquete?</summary><p>Diseño adaptado a móvil, publicación y una sesión para explicarte cómo actualizarla.</p></details>
-        <details><summary>¿Puedo actualizar la web yo mismo?</summary><p>Sí. Te dejo todo preparado para cambiar textos y fotos sin tocar código.</p></details>
-        <details><summary>¿Dónde se aloja la web?</summary><p>En un servidor de bajo coste que configuro y mantengo para ti.</p></details>
+    <section class="section" aria-labelledby="faq-titulo">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">// FAQ</p>
+          <h2 id="faq-titulo">Preguntas frecuentes</h2>
+        </div>
+        <details class="faq__item" open>
+          <summary class="faq__question">¿Cuánto tarda una web?</summary>
+          <p class="faq__answer">Una web básica, alrededor de una semana. Una web completa, entre dos y tres semanas.</p>
+        </details>
+        <details class="faq__item">
+          <summary class="faq__question">¿Qué incluye cada paquete?</summary>
+          <p class="faq__answer">Diseño adaptado a móvil, publicación y una sesión para explicarte cómo actualizarla.</p>
+        </details>
+        <details class="faq__item">
+          <summary class="faq__question">¿Puedo actualizar la web yo mismo?</summary>
+          <p class="faq__answer">Sí. Te dejo todo preparado para cambiar textos y fotos sin tocar código.</p>
+        </details>
+        <details class="faq__item">
+          <summary class="faq__question">¿Dónde se aloja la web?</summary>
+          <p class="faq__answer">En un servidor de bajo coste que configuro y mantengo para ti.</p>
+        </details>
       </div>
     </section>
 
-    <!-- 7. LLAMADA A LA ACCIÓN -->
-    <section class="seccion">
-      <div class="contenedor">
-        <div class="cta"><span class="etiqueta">// Contacto</span><h2>¿Tienes un negocio y necesitas una web?</h2><p>Cuéntame tu idea por WhatsApp y te respondo hoy mismo.</p><a href="https://wa.me/34000000000" class="boton boton--primario">Escríbeme por WhatsApp →</a></div>
+    <!-- LLAMADA A LA ACCIÓN -->
+    <section class="section" aria-labelledby="cta-titulo">
+      <div class="container">
+        <div class="cta">
+          <p class="eyebrow">// Contacto</p>
+          <h2 id="cta-titulo">¿Tienes un negocio y necesitas una web?</h2>
+          <p class="cta__text">Cuéntame tu idea por WhatsApp y te respondo hoy mismo.</p>
+          <a class="btn btn--primary" href="https://wa.me/34000000000">Escríbeme por WhatsApp →</a>
+        </div>
       </div>
     </section>
   </main>
+
+  <!-- FOOTER (se repite en todas las páginas) -->
   <footer class="footer">
-    <div class="contenedor">
+    <div class="container">
       <div class="footer__cols">
-        <div>
-          <a href="index.html" class="logo">carlos<span>.</span>bedoya</a>
-          <p style="margin-top:14px; max-width:360px;">Desarrollo web en Sevilla: webs para negocios, aplicaciones, chatbots e infraestructura de bajo coste.</p>
+        <div class="footer__brand">
+          <a class="header__logo" href="index.html">carlos<span>.</span>bedoya</a>
+          <p class="footer__text">Desarrollo web en Sevilla: webs para negocios, aplicaciones, chatbots e infraestructura de bajo coste.</p>
         </div>
+        <nav aria-label="Mapa del sitio">
+          <h2 class="footer__title">Mapa</h2>
+          <ul>
+            <li><a class="footer__link" href="index.html">Inicio</a></li>
+            <li><a class="footer__link" href="servicios.html">Servicios</a></li>
+            <li><a class="footer__link" href="proyectos.html">Proyectos</a></li>
+            <li><a class="footer__link" href="sobre-mi.html">Sobre mí</a></li>
+            <li><a class="footer__link" href="contacto.html">Contacto</a></li>
+          </ul>
+        </nav>
         <div>
-          <h4>Mapa</h4>
-          <ul><li><a href="index.html">Inicio</a></li><li><a href="servicios.html">Servicios</a></li><li><a href="proyectos.html">Proyectos</a></li><li><a href="contacto.html">Contacto</a></li></ul>
-        </div>
-        <div>
-          <h4>Contacto</h4>
-          <ul><li><a href="https://wa.me/34000000000">WhatsApp</a></li><li><a href="mailto:hola@carlosbedoya.dev">Email</a></li><li><a href="#">LinkedIn</a> · <a href="#">GitHub</a></li></ul>
+          <h2 class="footer__title">Contacto</h2>
+          <ul>
+            <li><a class="footer__link" href="https://wa.me/34000000000">WhatsApp</a></li>
+            <li><a class="footer__link" href="mailto:hola@carlosbedoya.dev">Email</a></li>
+            <li><a class="footer__link" href="#">LinkedIn</a></li>
+            <li><a class="footer__link" href="#">GitHub</a></li>
+          </ul>
         </div>
       </div>
-      <div class="footer__base"><span>© 2026 Carlos Bedoya</span><span>Diseñado y desarrollado con ayuda de IA</span></div>
+      <div class="footer__bottom">
+        <p>© <span class="footer__year">2026</span> Carlos Bedoya</p>
+        <p>Diseñado y desarrollado con ayuda de IA</p>
+      </div>
     </div>
   </footer>
+
   <script src="js/main.js"></script>
 </body>
 </html>

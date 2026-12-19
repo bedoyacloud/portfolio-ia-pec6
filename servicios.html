@@ -4,81 +4,245 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Servicios · Carlos Bedoya · Desarrollo web en Sevilla</title>
-  <meta name="description" content="Servicios de desarrollo web, aplicaciones, chatbots e infraestructura VPS.">
+  <meta name="description" content="Servicios de desarrollo web, aplicaciones, chatbots e infraestructura VPS en Sevilla.">
+
+  <!-- Open Graph: cómo se ve el enlace al compartirlo -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:title" content="Servicios · Carlos Bedoya">
+  <meta property="og:description" content="Servicios de desarrollo web, aplicaciones, chatbots e infraestructura VPS en Sevilla.">
+  <meta property="og:image" content="images/og-image.png">
+
+  <!-- Favicon -->
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+
+  <!-- Tipografías: Inter (textos) y JetBrains Mono (detalles técnicos) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;600;700&amp;display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <!-- HEADER (se repite en todas las páginas) -->
   <header class="header">
-    <div class="contenedor header__in">
-      <a href="index.html" class="logo">carlos<span>.</span>bedoya</a>
-      <nav><ul class="menu"><li><a href="index.html">Inicio</a></li><li><a href="servicios.html" class="activo">Servicios</a></li><li><a href="proyectos.html">Proyectos</a></li><li><a href="contacto.html">Contacto</a></li></ul></nav>
-      <div class="acciones">
-        <button class="tema" aria-label="Cambiar modo claro u oscuro">☀</button>
-        <a href="contacto.html" class="boton boton--primario">Hablemos</a>
-        <button class="boton-menu" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <div class="container header__inner">
+      <a class="header__logo" href="index.html" aria-label="Carlos Bedoya, ir al inicio">carlos<span>.</span>bedoya</a>
+
+      <nav class="nav" id="menu-principal" aria-label="Menú principal">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html">Inicio</a></li>
+          <li><a class="nav__link nav__link--active" href="servicios.html" aria-current="page">Servicios</a></li>
+          <li><a class="nav__link" href="proyectos.html">Proyectos</a></li>
+          <li><a class="nav__link" href="sobre-mi.html">Sobre mí</a></li>
+          <li><a class="nav__link" href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <button class="icon-btn header__theme" type="button" aria-label="Activar modo claro">☀</button>
+        <a class="btn btn--primary header__cta" href="contacto.html">Hablemos</a>
+        <button class="icon-btn header__menu-btn" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal">☰</button>
       </div>
     </div>
   </header>
-  <main>
-    <section class="cabecera-pagina"><div class="contenedor"><span class="etiqueta">// Servicios</span><h1>Todo lo que tu negocio necesita en internet</h1><p class="subtitulo">Elige un servicio o combínalos. Siempre con precios claros.</p></div></section>
-    <section class="seccion"><div class="contenedor">
-        <div class="servicio"><div class="servicio__visual">🖥️</div><div><span class="etiqueta">// Servicio 01</span><h2>Páginas web</h2><p class="subtitulo">Webs rápidas y adaptadas al móvil para comercios y autónomos.</p><ul><li>Qué incluye: análisis, diseño y desarrollo</li><li>Para quién: comercios, autónomos y pymes</li><li>Entrega: según el paquete elegido</li></ul><a href="contacto.html" class="boton boton--primario">Pedir presupuesto</a></div></div>
-        <div class="servicio"><div><span class="etiqueta">// Servicio 02</span><h2>Aplicaciones web</h2><p class="subtitulo">Herramientas a medida: reservas, pedidos, paneles de gestión.</p><ul><li>Qué incluye: análisis, diseño y desarrollo</li><li>Para quién: comercios, autónomos y pymes</li><li>Entrega: según el paquete elegido</li></ul><a href="contacto.html" class="boton boton--primario">Pedir presupuesto</a></div><div class="servicio__visual">⚙️</div></div>
-        <div class="servicio"><div class="servicio__visual">💬</div><div><span class="etiqueta">// Servicio 03</span><h2>Chatbots</h2><p class="subtitulo">Atención automática en tu web o WhatsApp, 24 horas.</p><ul><li>Qué incluye: análisis, diseño y desarrollo</li><li>Para quién: comercios, autónomos y pymes</li><li>Entrega: según el paquete elegido</li></ul><a href="contacto.html" class="boton boton--primario">Pedir presupuesto</a></div></div>
-        <div class="servicio"><div><span class="etiqueta">// Servicio 04</span><h2>Infraestructura VPS</h2><p class="subtitulo">Servidores de bajo coste en Contabo, seguros y con copias.</p><ul><li>Qué incluye: análisis, diseño y desarrollo</li><li>Para quién: comercios, autónomos y pymes</li><li>Entrega: según el paquete elegido</li></ul><a href="contacto.html" class="boton boton--primario">Pedir presupuesto</a></div><div class="servicio__visual">🗄️</div></div>
-    </div></section>
-    <section class="seccion"><div class="contenedor">
-      <div class="cabecera-seccion"><span class="etiqueta">// Comparativa</span><h2>Compara los paquetes</h2></div>
-      <div class="tabla-scroll"><table class="tabla">
-        <tr><th></th><th>Web básica · 300 €</th><th>Web completa · 500 €</th><th>Formación con IA</th></tr>
-        <tr><td>Páginas</td><td>1</td><td>Hasta 5</td><td>—</td></tr>
-        <tr><td>Formulario de contacto</td><td>—</td><td>Sí</td><td>—</td></tr>
-        <tr><td>Dominio y hosting</td><td>—</td><td>1 año</td><td>—</td></tr>
-        <tr><td>Clases</td><td>—</td><td>—</td><td>Por horas</td></tr>
-      </table></div>
-    </div></section>
-    <section class="seccion"><div class="contenedor"><div class="grid-3">
-        <article class="card precio">
-          <h3>Web básica</h3><div class="precio__cantidad">300 €</div><span class="subtitulo" style="margin:0;font-size:15px">Para empezar a estar en internet</span>
-          <ul><li>1 página con secciones</li><li>Adaptada a móvil</li><li>Botón de WhatsApp</li><li>Entrega en 1 semana</li></ul>
-          <a href="contacto.html" class="boton boton--secundario">Lo quiero</a>
+
+  <main id="contenido">
+
+    <!-- CABECERA DE LA PÁGINA -->
+    <section class="page-head">
+      <div class="container">
+        <p class="eyebrow">// Servicios</p>
+        <h1 class="page-head__title">Todo lo que tu negocio necesita en internet</h1>
+        <p class="lead">Elige un servicio o combínalos. Siempre con precios claros.</p>
+      </div>
+    </section>
+
+    <!-- SERVICIOS EN DETALLE -->
+    <section class="section" aria-label="Servicios en detalle">
+      <div class="container">
+        <article class="service">
+          <div class="service__visual" aria-hidden="true">&lt;/&gt;</div>
+          <div>
+            <p class="eyebrow">// Servicio 01</p>
+            <h2>Páginas web</h2>
+            <p class="lead">Webs rápidas y adaptadas al móvil para comercios y autónomos.</p>
+            <ul class="service__list">
+              <li class="service__item">Qué incluye: análisis, diseño y desarrollo</li>
+              <li class="service__item">Para quién: comercios, autónomos y pymes</li>
+              <li class="service__item">Entrega: según el paquete elegido</li>
+            </ul>
+            <a class="btn btn--primary" href="contacto.html">Pedir presupuesto →</a>
+          </div>
         </article>
-        <article class="card precio precio--destacado">
-          <span class="precio__badge">MÁS PEDIDO</span>
-          <h3>Web completa</h3><div class="precio__cantidad">500 €</div><span class="subtitulo" style="margin:0;font-size:15px">Para negocios que quieren crecer</span>
-          <ul><li>Hasta 5 páginas</li><li>Formulario de contacto</li><li>Dominio y hosting 1 año</li><li>SEO básico</li></ul>
-          <a href="contacto.html" class="boton boton--primario">Lo quiero</a>
+        <article class="service service--invertido">
+          <div class="service__visual service__visual--apps" aria-hidden="true">{ }</div>
+          <div>
+            <p class="eyebrow">// Servicio 02</p>
+            <h2>Aplicaciones web</h2>
+            <p class="lead">Herramientas a medida: reservas, pedidos y paneles de gestión.</p>
+            <ul class="service__list">
+              <li class="service__item">Qué incluye: análisis, diseño y desarrollo</li>
+              <li class="service__item">Para quién: comercios, autónomos y pymes</li>
+              <li class="service__item">Entrega: según el paquete elegido</li>
+            </ul>
+            <a class="btn btn--primary" href="contacto.html">Pedir presupuesto →</a>
+          </div>
         </article>
-        <article class="card precio">
-          <h3>Formación con IA</h3><div class="precio__cantidad">Por horas</div><span class="subtitulo" style="margin:0;font-size:15px">Aprende a crear tu propia web</span>
-          <ul><li>Clases 1 a 1</li><li>Tu web hecha al final</li><li>Herramientas de IA paso a paso</li><li>Presencial en Sevilla u online</li></ul>
-          <a href="contacto.html" class="boton boton--secundario">Más información</a>
+        <article class="service">
+          <div class="service__visual service__visual--chatbots" aria-hidden="true">&gt;_</div>
+          <div>
+            <p class="eyebrow">// Servicio 03</p>
+            <h2>Chatbots</h2>
+            <p class="lead">Atención automática en tu web o en WhatsApp, las 24 horas.</p>
+            <ul class="service__list">
+              <li class="service__item">Qué incluye: análisis, diseño y desarrollo</li>
+              <li class="service__item">Para quién: comercios, autónomos y pymes</li>
+              <li class="service__item">Entrega: según el paquete elegido</li>
+            </ul>
+            <a class="btn btn--primary" href="contacto.html">Pedir presupuesto →</a>
+          </div>
         </article>
-    </div></div></section>
-    <section class="seccion"><div class="contenedor"><div class="cta"><h2>¿No sabes qué paquete elegir?</h2><p>Te ayudo a decidir en una llamada de 15 minutos, sin compromiso.</p><a href="contacto.html" class="boton boton--primario">Hablemos →</a></div></div></section>
-  </main>
-  <footer class="footer">
-    <div class="contenedor">
-      <div class="footer__cols">
-        <div>
-          <a href="index.html" class="logo">carlos<span>.</span>bedoya</a>
-          <p style="margin-top:14px; max-width:360px;">Desarrollo web en Sevilla: webs para negocios, aplicaciones, chatbots e infraestructura de bajo coste.</p>
+        <article class="service service--invertido">
+          <div class="service__visual service__visual--vps" aria-hidden="true">[ ]</div>
+          <div>
+            <p class="eyebrow">// Servicio 04</p>
+            <h2>Infraestructura VPS</h2>
+            <p class="lead">Servidores de bajo coste en Contabo, seguros y con copias.</p>
+            <ul class="service__list">
+              <li class="service__item">Qué incluye: análisis, diseño y desarrollo</li>
+              <li class="service__item">Para quién: comercios, autónomos y pymes</li>
+              <li class="service__item">Entrega: según el paquete elegido</li>
+            </ul>
+            <a class="btn btn--primary" href="contacto.html">Pedir presupuesto →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- TABLA COMPARATIVA -->
+    <section class="section" aria-labelledby="comparativa-titulo">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">// Comparativa</p>
+          <h2 id="comparativa-titulo">Compara los paquetes</h2>
         </div>
-        <div>
-          <h4>Mapa</h4>
-          <ul><li><a href="index.html">Inicio</a></li><li><a href="servicios.html">Servicios</a></li><li><a href="proyectos.html">Proyectos</a></li><li><a href="contacto.html">Contacto</a></li></ul>
-        </div>
-        <div>
-          <h4>Contacto</h4>
-          <ul><li><a href="https://wa.me/34000000000">WhatsApp</a></li><li><a href="mailto:hola@carlosbedoya.dev">Email</a></li><li><a href="#">LinkedIn</a> · <a href="#">GitHub</a></li></ul>
+        <p class="table-wrap__hint">Desliza la tabla hacia los lados para ver todas las columnas →</p>
+        <div class="table-wrap" tabindex="0" role="region" aria-label="Tabla comparativa de paquetes">
+          <table class="compare-table">
+            <thead>
+              <tr><th scope="col">Incluye</th><th scope="col">Web básica · 300 €</th><th scope="col">Web completa · 500 €</th><th scope="col">Formación con IA</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Páginas</td><td>1</td><td>Hasta 5</td><td>—</td></tr>
+              <tr><td>Formulario de contacto</td><td>—</td><td>Sí</td><td>—</td></tr>
+              <tr><td>Dominio y hosting</td><td>—</td><td>1 año</td><td>—</td></tr>
+              <tr><td>Clases</td><td>—</td><td>—</td><td>Por horas</td></tr>
+            </tbody>
+          </table>
         </div>
       </div>
-      <div class="footer__base"><span>© 2026 Carlos Bedoya</span><span>Diseñado y desarrollado con ayuda de IA</span></div>
+    </section>
+
+    <!-- PAQUETES -->
+    <section class="section" aria-labelledby="paquetes-titulo">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">// Paquetes</p>
+          <h2 id="paquetes-titulo">Elige tu paquete</h2>
+        </div>
+        <div class="grid grid--3">
+          <article class="card price-card">
+            <h3>Web básica</h3>
+            <p class="price-card__amount">300 €</p>
+            <p class="price-card__subtitle">Para empezar a estar en internet</p>
+            <ul class="price-card__list">
+              <li class="price-card__item">1 página con secciones</li>
+              <li class="price-card__item">Adaptada a móvil</li>
+              <li class="price-card__item">Botón de WhatsApp</li>
+              <li class="price-card__item">Entrega en 1 semana</li>
+            </ul>
+            <a class="btn btn--secondary btn--bloque" href="contacto.html">Lo quiero</a>
+          </article>
+          <article class="card price-card price-card--featured">
+            <p class="price-card__badge">MÁS PEDIDO</p>
+            <h3>Web completa</h3>
+            <p class="price-card__amount">500 €</p>
+            <p class="price-card__subtitle">Para negocios que quieren crecer</p>
+            <ul class="price-card__list">
+              <li class="price-card__item">Hasta 5 páginas</li>
+              <li class="price-card__item">Formulario de contacto</li>
+              <li class="price-card__item">Dominio y hosting 1 año</li>
+              <li class="price-card__item">SEO básico</li>
+            </ul>
+            <a class="btn btn--primary btn--bloque" href="contacto.html">Lo quiero</a>
+          </article>
+          <article class="card price-card">
+            <h3>Formación con IA</h3>
+            <p class="price-card__amount">Por horas</p>
+            <p class="price-card__subtitle">Aprende a crear tu propia web</p>
+            <ul class="price-card__list">
+              <li class="price-card__item">Clases 1 a 1</li>
+              <li class="price-card__item">Tu web hecha al final</li>
+              <li class="price-card__item">Herramientas de IA paso a paso</li>
+              <li class="price-card__item">En Sevilla u online</li>
+            </ul>
+            <a class="btn btn--secondary btn--bloque" href="contacto.html">Más información</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- LLAMADA A LA ACCIÓN -->
+    <section class="section" aria-labelledby="cta-titulo">
+      <div class="container">
+        <div class="cta">
+          <h2 id="cta-titulo">¿No sabes qué paquete elegir?</h2>
+          <p class="cta__text">Te ayudo a decidir en una llamada de 15 minutos, sin compromiso.</p>
+          <a class="btn btn--primary" href="contacto.html">Hablemos →</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER (se repite en todas las páginas) -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__cols">
+        <div class="footer__brand">
+          <a class="header__logo" href="index.html">carlos<span>.</span>bedoya</a>
+          <p class="footer__text">Desarrollo web en Sevilla: webs para negocios, aplicaciones, chatbots e infraestructura de bajo coste.</p>
+        </div>
+        <nav aria-label="Mapa del sitio">
+          <h2 class="footer__title">Mapa</h2>
+          <ul>
+            <li><a class="footer__link" href="index.html">Inicio</a></li>
+            <li><a class="footer__link" href="servicios.html">Servicios</a></li>
+            <li><a class="footer__link" href="proyectos.html">Proyectos</a></li>
+            <li><a class="footer__link" href="sobre-mi.html">Sobre mí</a></li>
+            <li><a class="footer__link" href="contacto.html">Contacto</a></li>
+          </ul>
+        </nav>
+        <div>
+          <h2 class="footer__title">Contacto</h2>
+          <ul>
+            <li><a class="footer__link" href="https://wa.me/34000000000">WhatsApp</a></li>
+            <li><a class="footer__link" href="mailto:hola@carlosbedoya.dev">Email</a></li>
+            <li><a class="footer__link" href="#">LinkedIn</a></li>
+            <li><a class="footer__link" href="#">GitHub</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© <span class="footer__year">2026</span> Carlos Bedoya</p>
+        <p>Diseñado y desarrollado con ayuda de IA</p>
+      </div>
     </div>
   </footer>
+
   <script src="js/main.js"></script>
 </body>
 </html>

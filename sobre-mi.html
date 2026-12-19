@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es" data-tema="oscuro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sobre mí · Carlos Bedoya · Desarrollo web en Sevilla</title>
+  <meta name="description" content="Conoce a Carlos Bedoya, desarrollador web en Sevilla que crea webs, aplicaciones y chatbots.">
+
+  <!-- Open Graph: cómo se ve el enlace al compartirlo -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:title" content="Sobre mí · Carlos Bedoya">
+  <meta property="og:description" content="Conoce a Carlos Bedoya, desarrollador web en Sevilla que crea webs, aplicaciones y chatbots.">
+  <meta property="og:image" content="images/og-image.png">
+
+  <!-- Favicon -->
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+
+  <!-- Tipografías: Inter (textos) y JetBrains Mono (detalles técnicos) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;600;700&amp;display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <!-- HEADER (se repite en todas las páginas) -->
+  <header class="header">
+    <div class="container header__inner">
+      <a class="header__logo" href="index.html" aria-label="Carlos Bedoya, ir al inicio">carlos<span>.</span>bedoya</a>
+
+      <nav class="nav" id="menu-principal" aria-label="Menú principal">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html">Inicio</a></li>
+          <li><a class="nav__link" href="servicios.html">Servicios</a></li>
+          <li><a class="nav__link" href="proyectos.html">Proyectos</a></li>
+          <li><a class="nav__link nav__link--active" href="sobre-mi.html" aria-current="page">Sobre mí</a></li>
+          <li><a class="nav__link" href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <button class="icon-btn header__theme" type="button" aria-label="Activar modo claro">☀</button>
+        <a class="btn btn--primary header__cta" href="contacto.html">Hablemos</a>
+        <button class="icon-btn header__menu-btn" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <!-- PRESENTACIÓN -->
+    <section class="page-head" aria-labelledby="sobre-titulo">
+      <div class="container about">
+        <div class="about__photo" role="img" aria-label="Espacio para la foto de Carlos">CB</div>
+        <div class="about__text">
+          <p class="eyebrow">// Sobre mí</p>
+          <h1 id="sobre-titulo">Hola, soy Carlos</h1>
+          <p>Vivo en Sevilla y me encanta conectar con la gente y entender qué necesita su negocio. Creo webs, aplicaciones y chatbots, y monto servidores propios de bajo coste para que mis clientes no dependan de terceros.</p>
+          <p>Ahora mismo estoy aprendiendo Python y FastAPI para especializarme en backend y en la nube (AWS, Azure y GCP).</p>
+          <div class="hero__buttons">
+            <a class="btn btn--primary" href="contacto.html">Hablemos →</a>
+            <a class="btn btn--secondary" href="proyectos.html">Ver mis proyectos</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HABILIDADES -->
+    <section class="section" aria-labelledby="habilidades-titulo">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">// Habilidades</p>
+          <h2 id="habilidades-titulo">Con qué trabajo</h2>
+        </div>
+        <div class="grid grid--3">
+          <article class="card"><h3>Frontend</h3><p class="card__text">Maquetación semántica, responsive y accesible.</p><ul class="tags"><li class="tag">HTML</li><li class="tag">CSS</li><li class="tag">JavaScript</li></ul></article>
+          <article class="card"><h3>Backend</h3><p class="card__text">APIs y lógica de negocio.</p><ul class="tags"><li class="tag">Python</li><li class="tag">FastAPI</li><li class="tag">APIs REST</li></ul></article>
+          <article class="card"><h3>Infraestructura</h3><p class="card__text">Servidores, despliegues y copias de seguridad.</p><ul class="tags"><li class="tag">VPS Contabo</li><li class="tag">Docker</li><li class="tag">Git</li></ul></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRAYECTORIA -->
+    <section class="section" aria-labelledby="trayectoria-titulo">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">// Trayectoria</p>
+          <h2 id="trayectoria-titulo">Mi camino</h2>
+        </div>
+        <ol>
+          <li class="timeline__item"><span class="timeline__date">2026</span><div><h3>Curso de Diseño Web · CEI Sevilla</h3><p>HTML, CSS, JavaScript, Figma y Git.</p></div></li>
+          <li class="timeline__item"><span class="timeline__date">2026</span><div><h3>Primer proyecto real: tienda ViLu</h3><p>Diseño en Figma y maquetación a mano de principio a fin.</p></div></li>
+          <li class="timeline__item"><span class="timeline__date">Ahora</span><div><h3>Python y FastAPI</h3><p>Aprendiendo backend para crear APIs y aplicaciones completas.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- LLAMADA A LA ACCIÓN -->
+    <section class="section" aria-labelledby="cta-titulo">
+      <div class="container">
+        <div class="cta">
+          <h2 id="cta-titulo">¿Trabajamos juntos?</h2>
+          <p class="cta__text">Cuéntame tu idea y te propongo cómo hacerla realidad.</p>
+          <a class="btn btn--primary" href="contacto.html">Hablemos →</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER (se repite en todas las páginas) -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__cols">
+        <div class="footer__brand">
+          <a class="header__logo" href="index.html">carlos<span>.</span>bedoya</a>
+          <p class="footer__text">Desarrollo web en Sevilla: webs para negocios, aplicaciones, chatbots e infraestructura de bajo coste.</p>
+        </div>
+        <nav aria-label="Mapa del sitio">
+          <h2 class="footer__title">Mapa</h2>
+          <ul>
+            <li><a class="footer__link" href="index.html">Inicio</a></li>
+            <li><a class="footer__link" href="servicios.html">Servicios</a></li>
+            <li><a class="footer__link" href="proyectos.html">Proyectos</a></li>
+            <li><a class="footer__link" href="sobre-mi.html">Sobre mí</a></li>
+            <li><a class="footer__link" href="contacto.html">Contacto</a></li>
+          </ul>
+        </nav>
+        <div>
+          <h2 class="footer__title">Contacto</h2>
+          <ul>
+            <li><a class="footer__link" href="https://wa.me/34000000000">WhatsApp</a></li>
+            <li><a class="footer__link" href="mailto:hola@carlosbedoya.dev">Email</a></li>
+            <li><a class="footer__link" href="#">LinkedIn</a></li>
+            <li><a class="footer__link" href="#">GitHub</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© <span class="footer__year">2026</span> Carlos Bedoya</p>
+        <p>Diseñado y desarrollado con ayuda de IA</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

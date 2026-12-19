@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es" data-tema="oscuro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Caso: tienda ViLu · Carlos Bedoya · Desarrollo web en Sevilla</title>
+  <meta name="description" content="Caso de proyecto: tienda online de pulseras, madera pintada y chocolates hechos a mano en Sevilla.">
+
+  <!-- Open Graph: cómo se ve el enlace al compartirlo -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:title" content="Caso: tienda ViLu · Carlos Bedoya">
+  <meta property="og:description" content="Caso de proyecto: tienda online de pulseras, madera pintada y chocolates hechos a mano en Sevilla.">
+  <meta property="og:image" content="images/og-image.png">
+
+  <!-- Favicon -->
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+
+  <!-- Tipografías: Inter (textos) y JetBrains Mono (detalles técnicos) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;600;700&amp;display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <!-- HEADER (se repite en todas las páginas) -->
+  <header class="header">
+    <div class="container header__inner">
+      <a class="header__logo" href="index.html" aria-label="Carlos Bedoya, ir al inicio">carlos<span>.</span>bedoya</a>
+
+      <nav class="nav" id="menu-principal" aria-label="Menú principal">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html">Inicio</a></li>
+          <li><a class="nav__link" href="servicios.html">Servicios</a></li>
+          <li><a class="nav__link nav__link--active" href="proyectos.html" aria-current="page">Proyectos</a></li>
+          <li><a class="nav__link" href="sobre-mi.html">Sobre mí</a></li>
+          <li><a class="nav__link" href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <button class="icon-btn header__theme" type="button" aria-label="Activar modo claro">☀</button>
+        <a class="btn btn--primary header__cta" href="contacto.html">Hablemos</a>
+        <button class="icon-btn header__menu-btn" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <!-- CABECERA DEL CASO -->
+    <section class="page-head">
+      <div class="container">
+        <a class="btn btn--text" href="proyectos.html">← Volver a proyectos</a>
+        <p class="eyebrow">// Caso de proyecto</p>
+        <h1 class="page-head__title">Tienda de pulseras ViLu</h1>
+        <p class="lead">La web de un emprendimiento familiar de pulseras, madera pintada y chocolates hechos a mano en Sevilla.</p>
+        <div class="case__image" role="img" aria-label="Captura de la tienda ViLu">captura de la tienda ViLu</div>
+      </div>
+    </section>
+
+    <!-- FICHA Y DESCRIPCIÓN -->
+    <section class="section" aria-labelledby="caso-titulo">
+      <div class="container case__layout">
+        <aside class="card case__facts" aria-label="Ficha técnica">
+          <h2 class="hero__profile-title">Ficha técnica</h2>
+          <p><span class="case__fact-label">Cliente</span>ViLu · Hecho con amor</p>
+          <p><span class="case__fact-label">Año</span>2026</p>
+          <p><span class="case__fact-label">Tipo</span>Tienda online visual</p>
+          <div>
+            <span class="case__fact-label">Tecnologías</span>
+            <ul class="tags"><li class="tag">HTML</li><li class="tag">CSS</li><li class="tag">JavaScript</li></ul>
+          </div>
+          <a class="btn btn--secondary btn--bloque" href="#">Ver el código en GitHub</a>
+        </aside>
+        <div>
+          <h2 id="caso-titulo">Cómo se hizo</h2>
+          <div class="case__block">
+            <h3>El reto</h3>
+            <p>Mostrar los productos hechos a mano de forma cercana y permitir pedidos sin una pasarela de pago, pensando sobre todo en clientes que llegan desde el móvil.</p>
+          </div>
+          <div class="case__block">
+            <h3>La solución</h3>
+            <p>Una tienda visual con catálogo por categorías, filtros, galería con lightbox, carrusel de vídeos del taller y una cesta sencilla que envía el pedido por WhatsApp.</p>
+          </div>
+          <div class="case__block">
+            <h3>El resultado</h3>
+            <p>Un proyecto programado a mano, paso a paso y con Git, que es la base de este portfolio y el primer caso real que enseño a mis clientes.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NAVEGACIÓN ENTRE CASOS -->
+    <section class="section" aria-label="Más proyectos">
+      <div class="container case__nav">
+        <a class="btn btn--secondary" href="proyectos.html">← Todos los proyectos</a>
+        <a class="btn btn--primary" href="contacto.html">Quiero una web así →</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER (se repite en todas las páginas) -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__cols">
+        <div class="footer__brand">
+          <a class="header__logo" href="index.html">carlos<span>.</span>bedoya</a>
+          <p class="footer__text">Desarrollo web en Sevilla: webs para negocios, aplicaciones, chatbots e infraestructura de bajo coste.</p>
+        </div>
+        <nav aria-label="Mapa del sitio">
+          <h2 class="footer__title">Mapa</h2>
+          <ul>
+            <li><a class="footer__link" href="index.html">Inicio</a></li>
+            <li><a class="footer__link" href="servicios.html">Servicios</a></li>
+            <li><a class="footer__link" href="proyectos.html">Proyectos</a></li>
+            <li><a class="footer__link" href="sobre-mi.html">Sobre mí</a></li>
+            <li><a class="footer__link" href="contacto.html">Contacto</a></li>
+          </ul>
+        </nav>
+        <div>
+          <h2 class="footer__title">Contacto</h2>
+          <ul>
+            <li><a class="footer__link" href="https://wa.me/34000000000">WhatsApp</a></li>
+            <li><a class="footer__link" href="mailto:hola@carlosbedoya.dev">Email</a></li>
+            <li><a class="footer__link" href="#">LinkedIn</a></li>
+            <li><a class="footer__link" href="#">GitHub</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© <span class="footer__year">2026</span> Carlos Bedoya</p>
+        <p>Diseñado y desarrollado con ayuda de IA</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
