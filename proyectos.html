@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es" data-tema="oscuro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Proyectos · Carlos Bedoya · Desarrollo web en Sevilla</title>
+  <meta name="description" content="Proyectos de desarrollo web, apps, chatbots e infraestructura.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header class="header">
+    <div class="contenedor header__in">
+      <a href="index.html" class="logo">carlos<span>.</span>bedoya</a>
+      <nav><ul class="menu"><li><a href="index.html">Inicio</a></li><li><a href="servicios.html">Servicios</a></li><li><a href="proyectos.html" class="activo">Proyectos</a></li><li><a href="contacto.html">Contacto</a></li></ul></nav>
+      <div class="acciones">
+        <button class="tema" aria-label="Cambiar modo claro u oscuro">☀</button>
+        <a href="contacto.html" class="boton boton--primario">Hablemos</a>
+        <button class="boton-menu" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="cabecera-pagina"><div class="contenedor"><span class="etiqueta">// Proyectos</span><h1>Lo que he construido</h1><p class="subtitulo">Proyectos reales y propuestas, del frontend al servidor.</p></div></section>
+    <section class="seccion"><div class="contenedor">
+      <div class="filtros">
+        <button class="chip activo" data-filtro="todos">Todos</button>
+        <button class="chip" data-filtro="webs">Webs</button>
+        <button class="chip" data-filtro="apps">Aplicaciones</button>
+        <button class="chip" data-filtro="chatbots">Chatbots</button>
+        <button class="chip" data-filtro="infra">Infraestructura</button>
+      </div>
+      <div class="grid-3">
+        <article class="card proyecto" data-tipo="webs">
+          <div class="proyecto__imagen proyecto__imagen--b">captura del proyecto</div>
+          <div class="proyecto__cuerpo"><h3>Tienda de pulseras ViLu</h3><p>Tienda visual con catálogo, filtros y pedidos por WhatsApp.</p><div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div><a href="contacto.html" class="boton boton--texto">Ver caso →</a></div>
+        </article>
+        <article class="card proyecto" data-tipo="apps">
+          <div class="proyecto__imagen proyecto__imagen">captura del proyecto</div>
+          <div class="proyecto__cuerpo"><h3>Autobuses Dos Hermanas</h3><p>Propuesta: ubicación de los buses y tiempos de llegada estimados.</p><div class="tags"><span class="tag">JavaScript</span><span class="tag">API</span><span class="tag">Mapas</span></div><a href="contacto.html" class="boton boton--texto">Ver caso →</a></div>
+        </article>
+        <article class="card proyecto" data-tipo="infra">
+          <div class="proyecto__imagen proyecto__imagen--c">captura del proyecto</div>
+          <div class="proyecto__cuerpo"><h3>Servidor VPS de bajo coste</h3><p>Despliegue de webs y bases de datos en Contabo con Docker.</p><div class="tags"><span class="tag">Linux</span><span class="tag">Docker</span><span class="tag">Nginx</span></div><a href="contacto.html" class="boton boton--texto">Ver caso →</a></div>
+        </article>
+        <article class="card proyecto" data-tipo="chatbots">
+          <div class="proyecto__imagen proyecto__imagen--d">captura del proyecto</div>
+          <div class="proyecto__cuerpo"><h3>Chatbot para comercio</h3><p>Respuestas automáticas a preguntas frecuentes de clientes.</p><div class="tags"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">IA</span></div><a href="contacto.html" class="boton boton--texto">Ver caso →</a></div>
+        </article>
+        <article class="card proyecto" data-tipo="webs">
+          <div class="proyecto__imagen proyecto__imagen--e">captura del proyecto</div>
+          <div class="proyecto__cuerpo"><h3>Web para restaurante</h3><p>Carta digital, reservas y ubicación, pensada para móvil.</p><div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JS</span></div><a href="contacto.html" class="boton boton--texto">Ver caso →</a></div>
+        </article>
+        <article class="card proyecto" data-tipo="apps">
+          <div class="proyecto__imagen proyecto__imagen--f">captura del proyecto</div>
+          <div class="proyecto__cuerpo"><h3>Laboratorio de APIs</h3><p>Demos para explicar cómo funcionan las APIs en tiempo real.</p><div class="tags"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">REST</span></div><a href="contacto.html" class="boton boton--texto">Ver caso →</a></div>
+        </article>
+      </div>
+    </div></section>
+    <section class="seccion"><div class="contenedor">
+      <div class="cabecera-seccion"><span class="etiqueta">// Tecnologías</span><h2>Con qué trabajo</h2></div>
+      <div class="grid-3">
+        <article class="card"><h3>Frontend</h3><div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div></article>
+        <article class="card"><h3>Backend</h3><div class="tags"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">APIs REST</span></div></article>
+        <article class="card"><h3>Nube</h3><div class="tags"><span class="tag">VPS Contabo</span><span class="tag">AWS</span><span class="tag">Azure · GCP</span></div></article>
+      </div>
+    </div></section>
+    <section class="seccion"><div class="contenedor"><div class="cta"><h2>¿Tu proyecto será el siguiente?</h2><p>Cuéntame qué necesitas y lo vemos juntos.</p><a href="contacto.html" class="boton boton--primario">Hablemos →</a></div></div></section>
+  </main>
+  <footer class="footer">
+    <div class="contenedor">
+      <div class="footer__cols">
+        <div>
+          <a href="index.html" class="logo">carlos<span>.</span>bedoya</a>
+          <p style="margin-top:14px; max-width:360px;">Desarrollo web en Sevilla: webs para negocios, aplicaciones, chatbots e infraestructura de bajo coste.</p>
+        </div>
+        <div>
+          <h4>Mapa</h4>
+          <ul><li><a href="index.html">Inicio</a></li><li><a href="servicios.html">Servicios</a></li><li><a href="proyectos.html">Proyectos</a></li><li><a href="contacto.html">Contacto</a></li></ul>
+        </div>
+        <div>
+          <h4>Contacto</h4>
+          <ul><li><a href="https://wa.me/34000000000">WhatsApp</a></li><li><a href="mailto:hola@carlosbedoya.dev">Email</a></li><li><a href="#">LinkedIn</a> · <a href="#">GitHub</a></li></ul>
+        </div>
+      </div>
+      <div class="footer__base"><span>© 2026 Carlos Bedoya</span><span>Diseñado y desarrollado con ayuda de IA</span></div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

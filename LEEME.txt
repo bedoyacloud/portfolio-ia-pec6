@@ -1,0 +1,11 @@
+Portfolio de servicios web · Carlos Bedoya
+PEC 3 - Proyecto con IA
+==========================================
+Abrir index.html. Responsive y con modo claro/oscuro (botón ☀/☾).
+
+Páginas: index.html (7 secciones), servicios.html, proyectos.html, contacto.html
+Colores: Azul noche #0B1220, Gris niebla #E5E9F0, Gris pizarra #94A3B8, Albero #E9A23B, Azul cielo #38BDF8
+Tipografías: Inter (títulos y textos) y JetBrains Mono (etiquetas y detalles técnicos)
+Componentes: botones (primario, secundario, texto), card de servicio, card de precio, card de proyecto, paso, FAQ, CTA
+Interacción (js/main.js): menú móvil, modo claro/oscuro, filtros de proyectos, validación del formulario
+Pendiente: datos reales de contacto y capturas de los proyectos

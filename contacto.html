@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es" data-tema="oscuro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto · Carlos Bedoya · Desarrollo web en Sevilla</title>
+  <meta name="description" content="Contacta con Carlos Bedoya para tu proyecto web.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header class="header">
+    <div class="contenedor header__in">
+      <a href="index.html" class="logo">carlos<span>.</span>bedoya</a>
+      <nav><ul class="menu"><li><a href="index.html">Inicio</a></li><li><a href="servicios.html">Servicios</a></li><li><a href="proyectos.html">Proyectos</a></li><li><a href="contacto.html" class="activo">Contacto</a></li></ul></nav>
+      <div class="acciones">
+        <button class="tema" aria-label="Cambiar modo claro u oscuro">☀</button>
+        <a href="contacto.html" class="boton boton--primario">Hablemos</a>
+        <button class="boton-menu" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="cabecera-pagina"><div class="contenedor"><span class="etiqueta">// Contacto</span><h1>Hablemos de tu proyecto</h1><p class="subtitulo">Respondo en menos de 24 horas. Si es urgente, escríbeme por WhatsApp.</p></div></section>
+    <section class="seccion"><div class="contenedor contacto">
+      <form id="form-contacto" class="formulario" novalidate>
+        <div class="grid-2">
+          <div class="campo"><label for="nombre">Nombre</label><input id="nombre" name="nombre" placeholder="Tu nombre"></div>
+          <div class="campo"><label for="email">Email</label><input id="email" name="email" type="email" placeholder="tu@correo.com"></div>
+        </div>
+        <div class="grid-2">
+          <div class="campo"><label for="telefono">Teléfono</label><input id="telefono" name="telefono" placeholder="Opcional"></div>
+          <div class="campo"><label for="tipo">Tipo de proyecto</label><select id="tipo" name="tipo"><option>Página web</option><option>Aplicación web</option><option>Chatbot</option><option>Infraestructura VPS</option><option>Formación con IA</option></select></div>
+        </div>
+        <div class="campo"><label for="mensaje">Mensaje</label><textarea id="mensaje" name="mensaje" placeholder="Cuéntame tu idea"></textarea></div>
+        <button class="boton boton--primario" type="submit">Enviar mensaje →</button>
+        <p class="aviso" role="status"></p>
+      </form>
+      <aside>
+        <a class="dato" href="https://wa.me/34000000000"><span>💬</span><div><small>WhatsApp</small>+34 000 000 000</div></a>
+        <a class="dato" href="mailto:hola@carlosbedoya.dev"><span>✉️</span><div><small>Email</small>hola@carlosbedoya.dev</div></a>
+        <div class="dato"><span>🔗</span><div><small>Redes</small>LinkedIn · GitHub</div></div>
+        <div class="dato"><span>📍</span><div><small>Ubicación</small>Sevilla, España</div></div>
+        <div class="qr">código QR</div>
+      </aside>
+    </div></section>
+    <section class="seccion"><div class="contenedor faq">
+      <div class="cabecera-seccion"><span class="etiqueta">// Antes de escribir</span><h2>Dudas rápidas</h2></div>
+      <details open><summary>¿Trabajas solo en Sevilla?</summary><p>Me reúno en persona en Sevilla y alrededores, y trabajo online con cualquier lugar.</p></details>
+      <details><summary>¿Cómo se paga?</summary><p>50 % al empezar y 50 % al entregar.</p></details>
+      <details><summary>¿Haces mantenimiento?</summary><p>Sí, con un pequeño plan mensual opcional.</p></details>
+    </div></section>
+  </main>
+  <footer class="footer">
+    <div class="contenedor">
+      <div class="footer__cols">
+        <div>
+          <a href="index.html" class="logo">carlos<span>.</span>bedoya</a>
+          <p style="margin-top:14px; max-width:360px;">Desarrollo web en Sevilla: webs para negocios, aplicaciones, chatbots e infraestructura de bajo coste.</p>
+        </div>
+        <div>
+          <h4>Mapa</h4>
+          <ul><li><a href="index.html">Inicio</a></li><li><a href="servicios.html">Servicios</a></li><li><a href="proyectos.html">Proyectos</a></li><li><a href="contacto.html">Contacto</a></li></ul>
+        </div>
+        <div>
+          <h4>Contacto</h4>
+          <ul><li><a href="https://wa.me/34000000000">WhatsApp</a></li><li><a href="mailto:hola@carlosbedoya.dev">Email</a></li><li><a href="#">LinkedIn</a> · <a href="#">GitHub</a></li></ul>
+        </div>
+      </div>
+      <div class="footer__base"><span>© 2026 Carlos Bedoya</span><span>Diseñado y desarrollado con ayuda de IA</span></div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

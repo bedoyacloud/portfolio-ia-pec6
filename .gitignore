@@ -1,0 +1,20 @@
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Dependencias y builds (por si se añade alguna herramienta)
+node_modules/
+dist/
+*.log
+
+# Archivos comprimidos de entregas anteriores
+*.zip
+
+# Variables de entorno
+.env
