@@ -12,7 +12,8 @@ Este es el **proyecto con IA** del curso. El **proyecto a mano** es la tienda Vi
 | --- | --- |
 | Diseño visual en Figma (PEC 3) | [PEC 3 · Diseño visual](https://www.figma.com/design/2rlfcAB2Umkc2s6v5y5Ieh?node-id=25-253) |
 | Wireframe en Figma (PEC 2) | [Wireframes](https://www.figma.com/design/2rlfcAB2Umkc2s6v5y5Ieh?node-id=0-1) |
-| Repositorio en GitHub | _Añadir aquí el enlace después de hacer `git push`_ |
+| Repositorio en GitHub | [bedoyacloud/portfolio-ia-pec6](https://github.com/bedoyacloud/portfolio-ia-pec6) |
+| Web publicada (evolución posterior) | [creatuapp.es](https://creatuapp.es) |
 
 ## Páginas
 
@@ -163,12 +164,22 @@ Cambios hechos por mí en el código de la PEC 6:
 
 ## Pendiente
 
-- Poner los datos reales: número de WhatsApp, email, enlaces de LinkedIn y GitHub, foto y código QR.
-- Sustituir las capturas de los proyectos (degradados de color) por imágenes reales con `alt`, `width`, `height` y `loading="lazy"`.
-- Subir el repositorio a GitHub y añadir el enlace arriba.
+Esta versión usa **datos de ejemplo** (número de WhatsApp, email, enlaces de LinkedIn y GitHub, código QR) y degradados de color en lugar de capturas, porque era un proyecto de curso. Se sustituyen al publicar una versión real.
 
 ## Documentación del proyecto
 
 - [`PLAN.md`](PLAN.md): historial completo del proyecto, de la PEC 1 a la PEC 6.
 - [`AGENTS.md`](AGENTS.md) y [`agents/`](agents/): agentes de IA que han trabajado en el proyecto.
 - [`skills/`](skills/): ajustes que hay que hacer en el proyecto y cómo hacerlos.
+
+## Evolución tras la entrega
+
+Después de la PEC 6, el proyecto se convirtió en la web de un negocio real, **CreaTuApp** ([creatuapp.es](https://creatuapp.es)). Decisiones que tomé yo después de la entrega:
+
+- Cambiar la marca: de portfolio personal a empresa que asesora a emprendimientos, profesionales y pequeñas empresas a lanzar sus aplicaciones web.
+- Fijar los precios: web hecha con IA, 600 €; web completa, 1.800 €.
+- Quitar los proyectos que solo eran propuestas y destacar dos trabajos reales: la tienda ViLu (hecha a mano) y CitaEmbajadaAmericana.com (hecha con IA para entregar rápido).
+- Medir la tienda ViLu con PageSpeed Insights: rendimiento 100, accesibilidad 96, buenas prácticas 100 y SEO 100.
+- Dejar la documentación del curso (`PLAN.md`, `AGENTS.md`, `skills/`) fuera del repositorio público de la empresa.
+
+El código de esta evolución está en un repositorio aparte. Esta versión, la de la entrega, queda congelada en el tag `pec6`.
