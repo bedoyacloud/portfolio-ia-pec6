@@ -134,12 +134,12 @@ Resumidos y en orden; el historial completo está en [`PLAN.md`](PLAN.md).
 | Idea y referencias (PEC 1) | Propuesta de proyectos, 5 referencias y análisis | Reescrita con mi forma de escribir y acortada | ✅ |
 | Wireframe en Figma (PEC 2) | 6 páginas de baja fidelidad | — | ✅ |
 | Diseño visual en Figma (PEC 3) | Guía de estilo, componentes y 4 páginas | — | ✅ |
-| HTML de las 6 páginas | Estructura y textos de ejemplo | Páginas «Sobre mí» y «Caso» añadidas; un solo `h1`; `aria-current`; labels; errores del validador | ☐ |
-| `css/estilos.css` | Primera versión (PEC 3) | Reescrito con BEM, rem y variables; 3 errores de responsive corregidos | ☐ |
-| `js/main.js` | Menú, tema, filtros y formulario | Esc y cierre del menú, `aria-pressed`, `try/catch` en `localStorage`, año del footer | ☐ |
-| Documentación | README, PLAN, AGENTS y SKILLS | — | ☐ |
-| Cambio de marca a CreaTuApp | Textos nuevos, logotipo e imágenes de marca (favicon, icono, portada para redes) | Quitados los datos de ejemplo (WhatsApp, redes, QR); formulario por `mailto:` | ☐ |
-| Destacados, precios y datos de PageSpeed | Capturas, textos de las tarjetas y el bloque «Los números» (medido con PageSpeed Insights) | Precios y proyectos elegidos por Carlos | ☐ |
+| HTML de las 6 páginas | Estructura y textos de ejemplo | Páginas «Sobre mí» y «Caso» añadidas; un solo `h1`; `aria-current`; labels; errores del validador | ✅ |
+| `css/estilos.css` | Primera versión (PEC 3) | Reescrito con BEM, rem y variables; 3 errores de responsive corregidos | ✅ |
+| `js/main.js` | Menú, tema, filtros y formulario | Esc y cierre del menú, `aria-pressed`, `try/catch` en `localStorage`, año del footer | ✅ |
+| Documentación | README, PLAN, AGENTS y SKILLS | — | ✅ |
+| Cambio de marca a CreaTuApp | Textos nuevos, logotipo e imágenes de marca (favicon, icono, portada para redes) | Quitados los datos de ejemplo (WhatsApp, redes, QR); formulario por `mailto:` | ✅ |
+| Destacados, precios y datos de PageSpeed | Capturas, textos de las tarjetas y el bloque «Los números» (medido con PageSpeed Insights) | Precios y proyectos elegidos por Carlos | ✅ | (Yo le pedi que hiciera un analisis a ViLu)
 
 > **Carlos:** marca ☑ cada fila cuando la hayas revisado en Live Server y entiendas el código.
 
@@ -159,13 +159,11 @@ Cambios hechos por mí en el código de la PEC 6:
 
 ## Comparación con el proyecto manual
 
-> Borrador preparado con la IA a partir de lo ocurrido en los dos proyectos. **Carlos: revísalo y cuéntalo con tus palabras.**
-
-- **¿Qué ha sido más rápido con IA?** Todo lo repetitivo: el header y el footer en 6 páginas, las tarjetas, los textos de ejemplo y la documentación. También la revisión del responsive: la IA comprobó las 6 páginas en 11 anchos de pantalla en minutos, algo que a mano me lleva una tarde.
-- **¿Qué ha sido más difícil de controlar?** Que la IA hace más de lo que sé explicar. Usa técnicas que no hemos visto en clase (`aria-pressed`, `try/catch`, `@media (hover: hover)`, `min()` dentro de `minmax`) y tengo que repasarlas una a una. También las herramientas externas: el plan gratuito de Figma se quedó sin usos a mitad del diseño.
-- **¿Qué partes del código he tenido que corregir?** En la revisión salieron tres errores de responsive: el header se salía de la pantalla a 768 px, los enlaces del menú móvil quedaban pegados al borde y los enlaces del footer eran demasiado pequeños para el dedo. Además, el validador marcó 9 errores de `aria-label` mal usado y quedaban colores sin variable.
-- **¿Qué resultado visual es más fiel al diseño de la PEC 3?** El proyecto con IA, porque el código y el diseño salieron de la misma guía de estilo (mismos colores, tipografías y componentes). La tienda ViLu la maqueté a partir del wireframe, y en algunos puntos se aleja del diseño visual (hero, header y cards).
-- **¿Qué he aprendido al comparar ambos procesos?** Que a mano entiendo cada línea y aprendo más, aunque tardo mucho más. Con la IA avanzo muy rápido, pero tengo que revisar, probar en el navegador y decidir yo; si no, entrego código que no sé defender. Lo mejor es usar la IA para la estructura y la revisión, y escribir y entender yo las partes importantes.
+- **¿Qué ha sido más rápido con IA?** Todo lo repetitivo: el header y el footer en las 6 páginas, las tarjetas, los textos de ejemplo, la documentación. Pero donde más se nota es en el responsive: la IA revisó las 6 páginas en varios anchos de pantalla en minutos. A mano, eso mismo me habría costado mucho más tiempo.
+- **¿Qué ha sido más difícil de controlar?** Que la IA hace más de lo que yo sé explicar. Hay técnicas que todavía tengo que practicar (`aria-pressed`, `try/catch`, `@media (hover: hover)`, `min()` dentro de `minmax`), y las tengo que repasar una a una para entenderlas de verdad. Y luego están las herramientas externas: el plan gratuito de Figma se quedó sin usos a mitad del diseño. Ahí no hay IA que ayude.
+- **¿Qué partes del código he tenido que corregir?** En la revisión salieron tres errores de responsive: el header se salía de la pantalla a 768 px, los enlaces del menú móvil quedaban pegados al borde, y los enlaces del footer eran demasiado pequeños para el dedo. El validador, además, marcó 9 errores de `aria-label` mal usado y varios colores sin variable.
+- **¿Qué resultado visual es más fiel al diseño de la PEC 3?** El proyecto con IA, sin duda: el código y el diseño salieron de la misma guía de estilo, así que coinciden en colores, tipografías y componentes. La tienda ViLu la maqueté a partir del wireframe, y ahí sí se nota: el hero, el header y las cards se alejan del diseño visual original.
+- **¿Qué he aprendido al comparar ambos procesos?** Que a mano entiendo cada línea y aprendo más... aunque tardo mucho más en llegar. Con la IA avanzo rápido, pero la velocidad tiene trampa: si no reviso, no pruebo en el navegador y no decido yo, termino entregando código que no sé defender. La fórmula que me funciona es esta: IA para la estructura y la revisión, yo para entender y escribir las partes que de verdad importan.
 
 ## Pendiente
 
