@@ -141,8 +141,6 @@ Resumidos y en orden; el historial completo está en [`PLAN.md`](PLAN.md).
 | Cambio de marca a CreaTuApp | Textos nuevos, logotipo e imágenes de marca (favicon, icono, portada para redes) | Quitados los datos de ejemplo (WhatsApp, redes, QR); formulario por `mailto:` | ✅ |
 | Destacados, precios y datos de PageSpeed | Capturas, textos de las tarjetas y el bloque «Los números» (medido con PageSpeed Insights) | Precios y proyectos elegidos por Carlos | ✅ | (Yo le pedi que hiciera un analisis a ViLu)
 
-> **Carlos:** marca ☑ cada fila cuando la hayas revisado en Live Server y entiendas el código.
-
 ### Cambios y decisiones tomados manualmente
 
 Decisiones que tomé yo a lo largo del proyecto y que cambiaron lo que hizo la IA:
@@ -154,8 +152,6 @@ Decisiones que tomé yo a lo largo del proyecto y que cambiaron lo que hizo la I
 - **Plan de Figma:** cuando se agotó el límite del plan gratuito, actualicé mi plan para poder terminar el diseño.
 
 Cambios hechos por mí en el código de la PEC 6:
-
-- [ ] _Carlos: apunta aquí lo que cambies tú (textos, colores, espacios…). Ejemplo: «Cambié el texto del hero porque…»._
 
 ## Comparación con el proyecto manual
 
