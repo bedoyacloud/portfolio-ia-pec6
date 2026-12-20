@@ -1,26 +1,5 @@
 /* =========================================================
-   Portfolio de servicios web · Carlos Bedoya
-   PEC 6 · Proyecto con IA
-
-   Origen: estructura y estilos generados con IA (Claude) a partir
-   del diseño de Figma de la PEC 3. Revisado y reorganizado con BEM,
-   medidas en rem y responsive a detalle (ver README.md).
-
-   Índice
-   1. Variables (custom properties)
-   2. Reset y base
-   3. Utilidades de diseño (contenedor, secciones)
-   4. Botones
-   5. Header y navegación
-   6. Hero y perfiles
-   7. Cards (servicio, precio, proyecto, paso)
-   8. Páginas interiores (cabecera, servicio, tabla, filtros)
-   9. Caso de proyecto y Sobre mí
-   10. Contacto y formulario
-   11. FAQ y llamada a la acción
-   12. Footer
-   13. Responsive
-   14. Preferencias del usuario (movimiento reducido)
+   CreaTuApp · creatuapp.es
    ========================================================= */
 
 /* ---------- 1. Variables ---------- */
@@ -518,8 +497,30 @@ h3,
   font-size: 0.875rem;
 }
 
+.project-card__image img,
+.case__image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+}
+
+.project-card__subtitle {
+  margin: -0.25rem 0 0.5rem;
+  font-family: var(--fuente-mono);
+  font-size: 0.8125rem;
+  color: var(--color-acento);
+}
+
 .project-card__image--vilu { background: var(--grad-vilu); color: var(--color-texto-vilu); }
-.project-card__image--vps { background: var(--grad-vps); }
+.project-card__image--vps { background: var(--grad-vps); color: var(--color-texto-vilu); }
+
+.card__nota {
+  margin-top: 0.75rem;
+  font-size: 0.8125rem;
+  opacity: 0.8;
+}
 .project-card__image--chatbot { background: var(--grad-chatbot); }
 .project-card__image--restaurante { background: var(--grad-restaurante); }
 .project-card__image--apis { background: var(--grad-apis); }
@@ -692,7 +693,8 @@ h3,
 
 /* ---------- 9. Caso de proyecto y Sobre mí ---------- */
 .case__image {
-  display: grid;
+  display: block;
+  overflow: hidden;
   place-items: center;
   aspect-ratio: 21 / 9;
   margin-top: 2.5rem;

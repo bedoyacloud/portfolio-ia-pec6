@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Proyectos · Carlos Bedoya · Desarrollo web en Sevilla</title>
-  <meta name="description" content="Proyectos de desarrollo web, aplicaciones, chatbots e infraestructura de Carlos Bedoya.">
+  <title>Proyectos · CreaTuApp · Aplicaciones web para emprendedores</title>
+  <meta name="description" content="Proyectos de aplicaciones web, webs, chatbots e infraestructura de CreaTuApp.">
 
   <!-- Open Graph: cómo se ve el enlace al compartirlo -->
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_ES">
-  <meta property="og:title" content="Proyectos · Carlos Bedoya">
-  <meta property="og:description" content="Proyectos de desarrollo web, aplicaciones, chatbots e infraestructura de Carlos Bedoya.">
+  <meta property="og:title" content="Proyectos · CreaTuApp">
+  <meta property="og:description" content="Proyectos de aplicaciones web, webs, chatbots e infraestructura de CreaTuApp.">
   <meta property="og:image" content="images/og-image.png">
 
   <!-- Favicon -->
@@ -30,14 +30,14 @@
   <!-- HEADER (se repite en todas las páginas) -->
   <header class="header">
     <div class="container header__inner">
-      <a class="header__logo" href="index.html" aria-label="Carlos Bedoya, ir al inicio">carlos<span>.</span>bedoya</a>
+      <a class="header__logo" href="index.html" aria-label="CreaTuApp, ir al inicio">creatuapp<span>.es</span></a>
 
       <nav class="nav" id="menu-principal" aria-label="Menú principal">
         <ul class="nav__list">
           <li><a class="nav__link" href="index.html">Inicio</a></li>
           <li><a class="nav__link" href="servicios.html">Servicios</a></li>
           <li><a class="nav__link nav__link--active" href="proyectos.html" aria-current="page">Proyectos</a></li>
-          <li><a class="nav__link" href="sobre-mi.html">Sobre mí</a></li>
+          <li><a class="nav__link" href="nosotros.html">Nosotros</a></li>
           <li><a class="nav__link" href="contacto.html">Contacto</a></li>
         </ul>
       </nav>
@@ -56,7 +56,7 @@
     <section class="page-head">
       <div class="container">
         <p class="eyebrow">// Proyectos</p>
-        <h1 class="page-head__title">Lo que he construido</h1>
+        <h1 class="page-head__title">Lo que hemos construido</h1>
         <p class="lead">Proyectos reales y propuestas, del frontend al servidor.</p>
       </div>
     </section>
@@ -74,30 +74,44 @@
         </div>
         <div class="grid grid--3">
           <article class="card project-card" data-tipo="webs">
-            <div class="project-card__image project-card__image--vilu" role="img" aria-label="Captura del proyecto Tienda de pulseras ViLu">captura del proyecto</div>
+            <div class="project-card__image">
+              <picture>
+                <source srcset="images/vilu-tienda.webp" type="image/webp">
+                <img src="images/vilu-tienda.jpg" alt="Tienda ViLu: catálogo de pulseras con filtros por categoría y precios" width="960" height="600" loading="lazy">
+              </picture>
+            </div>
             <div class="project-card__body">
               <h3>Tienda de pulseras ViLu</h3>
-              <p class="card__text">Tienda visual con catálogo, filtros, cesta y pedidos por WhatsApp.</p>
-              <ul class="tags"><li class="tag">HTML</li><li class="tag">CSS</li><li class="tag">JavaScript</li></ul>
+              <p class="project-card__subtitle">(Sitio web profesional hecho a mano)</p>
+              <p class="card__text">Tienda visual con catálogo, filtros, cesta y pedidos por WhatsApp. PageSpeed: 100 en rendimiento, buenas prácticas y SEO.</p>
+              <ul class="tags"><li class="tag">HTML</li><li class="tag">CSS</li><li class="tag">JavaScript</li><li class="tag">SEO</li><li class="tag">Responsive</li></ul>
               <a class="btn btn--text" href="caso-tienda-vilu.html">Ver caso →</a>
             </div>
           </article>
-          <article class="card project-card" data-tipo="apps">
-            <div class="project-card__image" role="img" aria-label="Captura del proyecto Autobuses Dos Hermanas">captura del proyecto</div>
+          <article class="card project-card" data-tipo="webs">
+            <div class="project-card__image">
+              <picture>
+                <source srcset="images/citaembajada.webp" type="image/webp">
+                <img src="images/citaembajada.jpg" alt="Web CitaEmbajadaAmericana.com: asesoría personal para la visa americana" width="960" height="600" loading="lazy">
+              </picture>
+            </div>
             <div class="project-card__body">
-              <h3>Autobuses Dos Hermanas</h3>
-              <p class="card__text">Propuesta: ubicación de los buses y tiempos de llegada estimados.</p>
-              <ul class="tags"><li class="tag">JavaScript</li><li class="tag">API</li><li class="tag">Mapas</li></ul>
-              <a class="btn btn--text" href="contacto.html">Pedir información →</a>
+              <h3>CitaEmbajadaAmericana.com</h3>
+              <p class="project-card__subtitle">(Hecha con IA para entregar rápido)</p>
+              <p class="card__text">Web de asesoría con asistente de chat, testimonios en audio y panel de contactos. Entregada rápido gracias a la IA.</p>
+              <ul class="tags"><li class="tag">IA</li><li class="tag">HTML</li><li class="tag">n8n</li><li class="tag">Chatbot</li></ul>
+              <a class="btn btn--text" href="https://citaembajadaamericana.com" rel="noopener">Ver el sitio ↗</a>
             </div>
           </article>
           <article class="card project-card" data-tipo="infra">
-            <div class="project-card__image project-card__image--vps" role="img" aria-label="Captura del proyecto Servidor VPS de bajo coste">captura del proyecto</div>
+            <div class="project-card__image project-card__image--vps" role="img" aria-label="Tu propio servidor VPS">[ tu propio VPS ]</div>
             <div class="project-card__body">
-              <h3>Servidor VPS de bajo coste</h3>
-              <p class="card__text">Despliegue de webs y bases de datos en Contabo con Docker.</p>
+              <h3>Hazlo tú mismo: tu propio VPS</h3>
+              <p class="project-card__subtitle">(Tercera opción · más control, menos coste)</p>
+              <p class="card__text">Contrata tu servidor y monta tú mismo tu web o app. Próximamente, una guía paso a paso para hacerlo.</p>
               <ul class="tags"><li class="tag">Linux</li><li class="tag">Docker</li><li class="tag">Nginx</li></ul>
-              <a class="btn btn--text" href="contacto.html">Pedir información →</a>
+              <a class="btn btn--text" href="https://www.anrdoezrs.net/click-101816322-17248464" rel="sponsored noopener" target="_blank">Contrata tu propio VPS ↗</a>
+              <p class="card__text card__nota">Enlace de afiliado: si contratas desde aquí, CreaTuApp recibe una comisión sin coste extra para ti.</p>
             </div>
           </article>
           <article class="card project-card" data-tipo="chatbots">
@@ -136,12 +150,12 @@
       <div class="container">
         <div class="section__head">
           <p class="eyebrow">// Tecnologías</p>
-          <h2 id="tecnologias-titulo">Con qué trabajo</h2>
+          <h2 id="tecnologias-titulo">Con qué trabajamos</h2>
         </div>
         <div class="grid grid--3">
           <article class="card"><h3>Frontend</h3><ul class="tags"><li class="tag">HTML</li><li class="tag">CSS</li><li class="tag">JavaScript</li></ul></article>
           <article class="card"><h3>Backend</h3><ul class="tags"><li class="tag">Python</li><li class="tag">FastAPI</li><li class="tag">APIs REST</li></ul></article>
-          <article class="card"><h3>Nube</h3><ul class="tags"><li class="tag">VPS Contabo</li><li class="tag">AWS</li><li class="tag">Azure · GCP</li></ul></article>
+          <article class="card"><h3>Nube</h3><ul class="tags"><li class="tag">VPS propio</li><li class="tag">AWS</li><li class="tag">Azure · GCP</li></ul></article>
         </div>
       </div>
     </section>
@@ -151,7 +165,7 @@
       <div class="container">
         <div class="cta">
           <h2 id="cta-titulo">¿Tu proyecto será el siguiente?</h2>
-          <p class="cta__text">Cuéntame qué necesitas y lo vemos juntos.</p>
+          <p class="cta__text">Cuéntanos qué necesitas y lo vemos juntos.</p>
           <a class="btn btn--primary" href="contacto.html">Hablemos →</a>
         </div>
       </div>
@@ -163,8 +177,8 @@
     <div class="container">
       <div class="footer__cols">
         <div class="footer__brand">
-          <a class="header__logo" href="index.html">carlos<span>.</span>bedoya</a>
-          <p class="footer__text">Desarrollo web en Sevilla: webs para negocios, aplicaciones, chatbots e infraestructura de bajo coste.</p>
+          <a class="header__logo" href="index.html">creatuapp<span>.es</span></a>
+          <p class="footer__text">Asesoramos a emprendimientos, profesionales y pequeñas empresas a lanzar sus aplicaciones web online.</p>
         </div>
         <nav aria-label="Mapa del sitio">
           <h2 class="footer__title">Mapa</h2>
@@ -172,23 +186,20 @@
             <li><a class="footer__link" href="index.html">Inicio</a></li>
             <li><a class="footer__link" href="servicios.html">Servicios</a></li>
             <li><a class="footer__link" href="proyectos.html">Proyectos</a></li>
-            <li><a class="footer__link" href="sobre-mi.html">Sobre mí</a></li>
+            <li><a class="footer__link" href="nosotros.html">Nosotros</a></li>
             <li><a class="footer__link" href="contacto.html">Contacto</a></li>
           </ul>
         </nav>
         <div>
           <h2 class="footer__title">Contacto</h2>
           <ul>
-            <li><a class="footer__link" href="https://wa.me/34000000000">WhatsApp</a></li>
-            <li><a class="footer__link" href="mailto:hola@carlosbedoya.dev">Email</a></li>
-            <li><a class="footer__link" href="#">LinkedIn</a></li>
-            <li><a class="footer__link" href="#">GitHub</a></li>
+            <li><a class="footer__link" href="mailto:hola@creatuapp.es">Email</a></li>
           </ul>
         </div>
       </div>
       <div class="footer__bottom">
-        <p>© <span class="footer__year">2026</span> Carlos Bedoya</p>
-        <p>Diseñado y desarrollado con ayuda de IA</p>
+        <p>© <span class="footer__year">2026</span> CreaTuApp</p>
+        <p>Hecho en Sevilla</p>
       </div>
     </div>
   </footer>

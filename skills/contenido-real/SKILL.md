@@ -11,7 +11,7 @@ description: Sustituir los datos y las imágenes de ejemplo por los reales. Usar
 | `https://wa.me/34000000000` y `+34 000 000 000` | Todas las páginas (footer), Inicio (botón final) y Contacto | Número real de WhatsApp |
 | `hola@carlosbedoya.dev` | Footer y Contacto | Email real |
 | Enlaces `#` de LinkedIn y GitHub | Footer, Contacto y Caso ViLu | URL reales |
-| «CB» en lugar de foto | `sobre-mi.html` (`.about__photo`) | Foto con `<img>` |
+| Logotipo «app» en lugar de foto | `nosotros.html` (`.about__photo`) | Foto o logotipo con `<img>` |
 | «código QR» | `contacto.html` (`.qr`) | Imagen del QR de la tarjeta |
 | Degradados «captura del proyecto» | Inicio, Proyectos y Caso | Capturas reales |
 | `og:image` relativa | `<head>` de cada página | URL completa cuando la web esté publicada |

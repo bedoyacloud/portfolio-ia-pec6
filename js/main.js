@@ -1,16 +1,5 @@
 // =========================================================
-// Portfolio · Carlos Bedoya · Interacciones con JavaScript
-//
-// Origen: primera versión generada con IA (Claude) en la PEC 3.
-// Mejorado con IA en la PEC 6: el menú se cierra con Esc y al
-// pulsar un enlace, los filtros indican su estado con aria-pressed
-// y el acceso a localStorage va dentro de try/catch.
-//
-// 1. Menú móvil
-// 2. Modo claro / oscuro
-// 3. Filtros de proyectos
-// 4. Validación del formulario de contacto
-// 5. Año actual en el footer
+// CreaTuApp · Interacciones con JavaScript
 // =========================================================
 
 // ---------- 1. Menú móvil ----------
@@ -112,7 +101,7 @@ const formulario = document.querySelector("#form-contacto");
 
 if (formulario) {
   formulario.addEventListener("submit", (evento) => {
-    evento.preventDefault(); // todavía no hay servidor que reciba el mensaje
+    evento.preventDefault(); // no hay servidor que reciba el formulario: se envía por correo (mailto)
 
     const aviso = formulario.querySelector(".form__message");
     const nombre = formulario.elements.nombre.value.trim();
@@ -132,8 +121,14 @@ if (formulario) {
       return;
     }
 
-    aviso.textContent = `¡Gracias, ${nombre}! Te escribo en menos de 24 horas.`;
+    const tipo = formulario.elements.tipo.value;
+    const telefono = formulario.elements.telefono.value.trim();
+    const cuerpo = `${mensaje}\n\n— ${nombre}\nEmail: ${email}` + (telefono ? `\nTeléfono: ${telefono}` : "");
+    const enlace = `mailto:hola@creatuapp.es?subject=${encodeURIComponent("Consulta: " + tipo)}&body=${encodeURIComponent(cuerpo)}`;
+
+    aviso.textContent = `¡Gracias, ${nombre}! Se abrirá tu aplicación de correo para enviarnos el mensaje.`;
     aviso.className = "form__message form__message--ok";
+    window.location.href = enlace;
     formulario.reset();
   });
 }

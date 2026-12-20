@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Caso: tienda ViLu · Carlos Bedoya · Desarrollo web en Sevilla</title>
+  <title>Caso: tienda ViLu · CreaTuApp · Aplicaciones web para emprendedores</title>
   <meta name="description" content="Caso de proyecto: tienda online de pulseras, madera pintada y chocolates hechos a mano en Sevilla.">
 
   <!-- Open Graph: cómo se ve el enlace al compartirlo -->
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_ES">
-  <meta property="og:title" content="Caso: tienda ViLu · Carlos Bedoya">
+  <meta property="og:title" content="Caso: tienda ViLu · CreaTuApp">
   <meta property="og:description" content="Caso de proyecto: tienda online de pulseras, madera pintada y chocolates hechos a mano en Sevilla.">
   <meta property="og:image" content="images/og-image.png">
 
@@ -30,14 +30,14 @@
   <!-- HEADER (se repite en todas las páginas) -->
   <header class="header">
     <div class="container header__inner">
-      <a class="header__logo" href="index.html" aria-label="Carlos Bedoya, ir al inicio">carlos<span>.</span>bedoya</a>
+      <a class="header__logo" href="index.html" aria-label="CreaTuApp, ir al inicio">creatuapp<span>.es</span></a>
 
       <nav class="nav" id="menu-principal" aria-label="Menú principal">
         <ul class="nav__list">
           <li><a class="nav__link" href="index.html">Inicio</a></li>
           <li><a class="nav__link" href="servicios.html">Servicios</a></li>
           <li><a class="nav__link nav__link--active" href="proyectos.html" aria-current="page">Proyectos</a></li>
-          <li><a class="nav__link" href="sobre-mi.html">Sobre mí</a></li>
+          <li><a class="nav__link" href="nosotros.html">Nosotros</a></li>
           <li><a class="nav__link" href="contacto.html">Contacto</a></li>
         </ul>
       </nav>
@@ -57,8 +57,14 @@
         <a class="btn btn--text" href="proyectos.html">← Volver a proyectos</a>
         <p class="eyebrow">// Caso de proyecto</p>
         <h1 class="page-head__title">Tienda de pulseras ViLu</h1>
+        <p class="project-card__subtitle">(Sitio web profesional hecho a mano)</p>
         <p class="lead">La web de un emprendimiento familiar de pulseras, madera pintada y chocolates hechos a mano en Sevilla.</p>
-        <div class="case__image" role="img" aria-label="Captura de la tienda ViLu">captura de la tienda ViLu</div>
+        <div class="case__image">
+          <picture>
+            <source srcset="images/vilu-tienda.webp" type="image/webp">
+            <img src="images/vilu-tienda.jpg" alt="Tienda ViLu: catálogo de pulseras con filtros por categoría y precios" width="960" height="600">
+          </picture>
+        </div>
       </div>
     </section>
 
@@ -74,7 +80,6 @@
             <span class="case__fact-label">Tecnologías</span>
             <ul class="tags"><li class="tag">HTML</li><li class="tag">CSS</li><li class="tag">JavaScript</li></ul>
           </div>
-          <a class="btn btn--secondary btn--bloque" href="#">Ver el código en GitHub</a>
         </aside>
         <div>
           <h2 id="caso-titulo">Cómo se hizo</h2>
@@ -88,7 +93,18 @@
           </div>
           <div class="case__block">
             <h3>El resultado</h3>
-            <p>Un proyecto programado a mano, paso a paso y con Git, que es la base de este portfolio y el primer caso real que enseño a mis clientes.</p>
+            <p>Una tienda programada a mano, paso a paso y con Git, publicada en su propio subdominio. Es nuestro primer caso real y la prueba de cómo trabajamos.</p>
+          </div>
+          <div class="case__block">
+            <h3>Los números</h3>
+            <p>Medidos con Google PageSpeed Insights (Lighthouse) sobre la tienda publicada, el 20 de diciembre de 2026:</p>
+            <ul class="service__list">
+              <li class="service__item">Móvil y escritorio: Rendimiento 100 · Accesibilidad 96 · Buenas prácticas 100 · SEO 100</li>
+              <li class="service__item">Móvil con 4G lenta: primer contenido en 0,9 s, contenido principal en 1,7 s</li>
+              <li class="service__item">Escritorio: primer contenido en 0,2 s, contenido principal en 0,6 s</li>
+              <li class="service__item">Sin bloqueos (0 ms) ni saltos de diseño (0), con una sola hoja de estilos y un solo script</li>
+            </ul>
+            <p>Siguiente mejora: pasar las imágenes a WebP (ahorro estimado de 805 KiB) y subir el contraste de algunos textos.</p>
           </div>
         </div>
       </div>
@@ -99,6 +115,7 @@
       <div class="container case__nav">
         <a class="btn btn--secondary" href="proyectos.html">← Todos los proyectos</a>
         <a class="btn btn--primary" href="contacto.html">Quiero una web así →</a>
+        <a class="btn btn--secondary" href="https://tiendas-vilu.creatuapp.es" rel="noopener">Ver la tienda en vivo ↗</a>
       </div>
     </section>
   </main>
@@ -108,8 +125,8 @@
     <div class="container">
       <div class="footer__cols">
         <div class="footer__brand">
-          <a class="header__logo" href="index.html">carlos<span>.</span>bedoya</a>
-          <p class="footer__text">Desarrollo web en Sevilla: webs para negocios, aplicaciones, chatbots e infraestructura de bajo coste.</p>
+          <a class="header__logo" href="index.html">creatuapp<span>.es</span></a>
+          <p class="footer__text">Asesoramos a emprendimientos, profesionales y pequeñas empresas a lanzar sus aplicaciones web online.</p>
         </div>
         <nav aria-label="Mapa del sitio">
           <h2 class="footer__title">Mapa</h2>
@@ -117,23 +134,20 @@
             <li><a class="footer__link" href="index.html">Inicio</a></li>
             <li><a class="footer__link" href="servicios.html">Servicios</a></li>
             <li><a class="footer__link" href="proyectos.html">Proyectos</a></li>
-            <li><a class="footer__link" href="sobre-mi.html">Sobre mí</a></li>
+            <li><a class="footer__link" href="nosotros.html">Nosotros</a></li>
             <li><a class="footer__link" href="contacto.html">Contacto</a></li>
           </ul>
         </nav>
         <div>
           <h2 class="footer__title">Contacto</h2>
           <ul>
-            <li><a class="footer__link" href="https://wa.me/34000000000">WhatsApp</a></li>
-            <li><a class="footer__link" href="mailto:hola@carlosbedoya.dev">Email</a></li>
-            <li><a class="footer__link" href="#">LinkedIn</a></li>
-            <li><a class="footer__link" href="#">GitHub</a></li>
+            <li><a class="footer__link" href="mailto:hola@creatuapp.es">Email</a></li>
           </ul>
         </div>
       </div>
       <div class="footer__bottom">
-        <p>© <span class="footer__year">2026</span> Carlos Bedoya</p>
-        <p>Diseñado y desarrollado con ayuda de IA</p>
+        <p>© <span class="footer__year">2026</span> CreaTuApp</p>
+        <p>Hecho en Sevilla</p>
       </div>
     </div>
   </footer>

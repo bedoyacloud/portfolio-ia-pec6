@@ -1,10 +1,10 @@
-# Portfolio de servicios web · Carlos Bedoya
+# CreaTuApp · Proyecto con IA (PEC 6)
 
-**PEC 6 · Proyecto con IA** · CEI Sevilla · Diseño Web (octubre 2026)
+**PEC 6 · Proyecto con IA** · CEI Sevilla · Diseño Web (diciembre 2026)
 
-Web personal en la que presento mis servicios como desarrollador web en Sevilla: páginas web para negocios, aplicaciones web, chatbots e infraestructura en VPS de bajo coste, con paquetes de **300 €** y **500 €** y formación para crear webs con IA. Es la web a la que lleva el código QR de mi tarjeta de presentación.
+Web de **CreaTuApp** ([creatuapp.es](https://creatuapp.es)): asesoramos a emprendimientos, profesionales y pequeñas empresas a lanzar sus aplicaciones web online. Nació como el portfolio de servicios de Carlos Bedoya y, después de la primera entrega, se convirtió en la web de un negocio real. Ofrece asesoría de la idea, aplicaciones web, webs y chatbots, y puesta online, con dos paquetes: **web hecha con IA (600 €)** y **web completa (1.800 €)**, además de formación con IA.
 
-Este es el **proyecto con IA** del curso. El **proyecto a mano** es la tienda ViLu (repositorio `vilu-store`).
+Este es el **proyecto con IA** del curso. El **proyecto a mano** es la tienda ViLu (repositorio `vilu-store`), que además es un caso destacado de esta web.
 
 ## Enlaces
 
@@ -13,24 +13,24 @@ Este es el **proyecto con IA** del curso. El **proyecto a mano** es la tienda Vi
 | Diseño visual en Figma (PEC 3) | [PEC 3 · Diseño visual](https://www.figma.com/design/2rlfcAB2Umkc2s6v5y5Ieh?node-id=25-253) |
 | Wireframe en Figma (PEC 2) | [Wireframes](https://www.figma.com/design/2rlfcAB2Umkc2s6v5y5Ieh?node-id=0-1) |
 | Repositorio en GitHub | [bedoyacloud/portfolio-ia-pec6](https://github.com/bedoyacloud/portfolio-ia-pec6) |
-| Web publicada (evolución posterior) | [creatuapp.es](https://creatuapp.es) |
+| Web publicada | [creatuapp.es](https://creatuapp.es) |
 
 ## Páginas
 
 | Archivo | Página | Contenido |
 | --- | --- | --- |
-| `index.html` | Inicio | Hero con mis dos perfiles, servicios, paquetes, proyectos destacados, cómo trabajo, preguntas frecuentes y llamada a la acción |
+| `index.html` | Inicio | Hero, servicios, paquetes y precios, trabajos destacados (ViLu, CitaEmbajadaAmericana.com y la opción de VPS propio), cómo trabajamos, preguntas frecuentes y llamada a la acción |
 | `servicios.html` | Servicios | Los 4 servicios en detalle, tabla comparativa, paquetes y llamada a la acción |
-| `proyectos.html` | Proyectos | Filtros, 6 proyectos, tecnologías y llamada a la acción |
-| `caso-tienda-vilu.html` | Caso de proyecto | Ficha técnica, reto, solución y resultado de la tienda ViLu |
-| `sobre-mi.html` | Sobre mí | Presentación, habilidades, trayectoria y llamada a la acción |
-| `contacto.html` | Contacto | Formulario con validación, datos de contacto, código QR y dudas rápidas |
+| `proyectos.html` | Proyectos | Filtros, proyectos con captura real, tecnologías y llamada a la acción |
+| `caso-tienda-vilu.html` | Caso de proyecto | Ficha técnica, reto, solución, resultado y datos de PageSpeed de la tienda ViLu |
+| `nosotros.html` | Nosotros | Quiénes somos, con qué trabajamos, nuestro camino y llamada a la acción |
+| `contacto.html` | Contacto | Formulario con validación (se envía por correo), datos de contacto y dudas rápidas |
 
 ```mermaid
 flowchart LR
   I[Inicio] --> S[Servicios]
   I --> P[Proyectos]
-  I --> M[Sobre mí]
+  I --> M[Nosotros]
   I --> C[Contacto]
   P --> V[Caso: tienda ViLu]
   V --> P
@@ -53,10 +53,10 @@ No necesita instalar nada: es HTML, CSS y JavaScript sin dependencias.
 ```text
 portfolio-ia/
 ├── index.html, servicios.html, proyectos.html,
-│   caso-tienda-vilu.html, sobre-mi.html, contacto.html
+│   caso-tienda-vilu.html, nosotros.html, contacto.html
 ├── css/estilos.css      → un solo archivo de estilos (BEM, variables, rem)
 ├── js/main.js           → todas las interacciones
-├── images/              → favicon, apple-touch-icon e imagen Open Graph
+├── images/              → favicon, iconos, imagen Open Graph y capturas de los proyectos (WebP y JPG)
 ├── agents/              → definición de los agentes de IA que trabajaron
 ├── skills/              → ajustes que hay que hacer en el proyecto
 ├── AGENTS.md            → índice de agentes y cómo se reparten el trabajo
@@ -78,7 +78,7 @@ portfolio-ia/
 1. **Menú móvil:** botón ☰ que abre y cierra el menú; se cierra al elegir una página o con la tecla Esc.
 2. **Modo claro / oscuro:** botón ☀ / ☾; la elección se guarda en `localStorage` y se mantiene al cambiar de página.
 3. **Filtros de proyectos:** en Proyectos, muestran solo las tarjetas del tipo elegido.
-4. **Validación del formulario:** en Contacto, avisa si faltan campos o si el email no es válido.
+4. **Formulario de contacto:** en Contacto, avisa si faltan campos o si el email no es válido y, si todo está bien, abre el correo con el mensaje ya escrito (`mailto:`), porque la web no tiene servidor que reciba formularios.
 5. **Año actual** en el footer.
 
 Las preguntas frecuentes usan `<details>` y `<summary>`, que se abren sin JavaScript.
@@ -123,6 +123,9 @@ Resumidos y en orden; el historial completo está en [`PLAN.md`](PLAN.md).
 3. **PEC 2 · Wireframe:** «Crea algo muy básico para la opción manual, recuerda que soy un aprendiz, y además la opción con IA» (con el enunciado de la PEC 2).
 4. **PEC 3 · Diseño:** «Crea el diseño visual completo en Figma para cada proyecto, con colores y tipografías reales, botones y cards, a partir del wireframe» (con el enunciado y la rúbrica de la PEC 3).
 5. **PEC 6 · Proyecto completo:** «Te paso la información del proyecto con IA que debo entregar; hazlo en automático y luego yo veré el resultado y te pediré ajustes o validaciones» (con la rúbrica de la PEC 6).
+6. **Después de la entrega · Marca:** «Que dejemos de ser el sitio web de Carlos Bedoya y nos convirtamos en CreaTuApp: asesoramos a emprendimientos, profesionales y pequeñas empresas a lanzar sus aplicaciones web online (¿lo mejorarías?)».
+7. **Después de la entrega · Destacados y precios:** «Actualicemos nuestros trabajos destacados: captura de ViLu, CitaEmbajadaAmericana.com como segundo trabajo hecho con IA por agilidad, el VPS como tercera opción; precios: web completa 1.800 € y la hecha por IA 600 €».
+8. **Después de la entrega · Datos reales:** «Mide la tienda ViLu y agrega datos reales» (PageSpeed Insights).
 
 ### Qué partes se generaron, corrigieron o mejoraron con IA
 
@@ -135,6 +138,8 @@ Resumidos y en orden; el historial completo está en [`PLAN.md`](PLAN.md).
 | `css/estilos.css` | Primera versión (PEC 3) | Reescrito con BEM, rem y variables; 3 errores de responsive corregidos | ☐ |
 | `js/main.js` | Menú, tema, filtros y formulario | Esc y cierre del menú, `aria-pressed`, `try/catch` en `localStorage`, año del footer | ☐ |
 | Documentación | README, PLAN, AGENTS y SKILLS | — | ☐ |
+| Cambio de marca a CreaTuApp | Textos nuevos, logotipo e imágenes de marca (favicon, icono, portada para redes) | Quitados los datos de ejemplo (WhatsApp, redes, QR); formulario por `mailto:` | ☐ |
+| Destacados, precios y datos de PageSpeed | Capturas, textos de las tarjetas y el bloque «Los números» (medido con PageSpeed Insights) | Precios y proyectos elegidos por Carlos | ☐ |
 
 > **Carlos:** marca ☑ cada fila cuando la hayas revisado en Live Server y entiendas el código.
 
@@ -164,7 +169,9 @@ Cambios hechos por mí en el código de la PEC 6:
 
 ## Pendiente
 
-Esta versión usa **datos de ejemplo** (número de WhatsApp, email, enlaces de LinkedIn y GitHub, código QR) y degradados de color en lugar de capturas, porque era un proyecto de curso. Se sustituyen al publicar una versión real.
+- El email `hola@creatuapp.es` y el formulario por `mailto:` son provisionales, hasta tener un formulario con servidor.
+- Sustituir el enlace del VPS por la landing propia cuando esté hecha.
+- Mejoras de SEO: datos estructurados (JSON-LD), textos `alt` y imágenes en WebP en la tienda ViLu.
 
 ## Documentación del proyecto
 
@@ -172,14 +179,14 @@ Esta versión usa **datos de ejemplo** (número de WhatsApp, email, enlaces de L
 - [`AGENTS.md`](AGENTS.md) y [`agents/`](agents/): agentes de IA que han trabajado en el proyecto.
 - [`skills/`](skills/): ajustes que hay que hacer en el proyecto y cómo hacerlos.
 
-## Evolución tras la entrega
+## Cambios después de la primera entrega
 
-Después de la PEC 6, el proyecto se convirtió en la web de un negocio real, **CreaTuApp** ([creatuapp.es](https://creatuapp.es)). Decisiones que tomé yo después de la entrega:
+Tras la primera entrega, decidí convertir el proyecto en la web de un negocio real, **CreaTuApp** ([creatuapp.es](https://creatuapp.es)), publicada en mi VPS de Contabo con despliegue automático (GitHub Actions + rsync). Decisiones que tomé yo:
 
-- Cambiar la marca: de portfolio personal a empresa que asesora a emprendimientos, profesionales y pequeñas empresas a lanzar sus aplicaciones web.
-- Fijar los precios: web hecha con IA, 600 €; web completa, 1.800 €.
-- Quitar los proyectos que solo eran propuestas y destacar dos trabajos reales: la tienda ViLu (hecha a mano) y CitaEmbajadaAmericana.com (hecha con IA para entregar rápido).
-- Medir la tienda ViLu con PageSpeed Insights: rendimiento 100, accesibilidad 96, buenas prácticas 100 y SEO 100.
-- Dejar la documentación del curso (`PLAN.md`, `AGENTS.md`, `skills/`) fuera del repositorio público de la empresa.
+- **Marca:** de portfolio personal a empresa que asesora a emprendimientos, profesionales y pequeñas empresas a lanzar sus aplicaciones web.
+- **Precios:** web hecha con IA, 600 €; web completa, 1.800 €.
+- **Proyectos:** quitar los que solo eran propuestas y destacar dos trabajos reales: la tienda ViLu (hecha a mano) y CitaEmbajadaAmericana.com (hecha con IA para entregar rápido). El VPS propio pasa a ser una tercera opción con enlace de afiliado.
+- **Datos reales:** medir la tienda ViLu con PageSpeed Insights (rendimiento 100, accesibilidad 96, buenas prácticas 100 y SEO 100) y publicar los resultados en su caso.
+- **Documentación del curso:** `PLAN.md`, `AGENTS.md` y `skills/` solo viven en este repositorio de la entrega; el repositorio público de la empresa no los incluye.
 
-El código de esta evolución está en un repositorio aparte. Esta versión, la de la entrega, queda congelada en el tag `pec6`.
+La versión de la primera entrega (portfolio de Carlos Bedoya) está en el tag `pec6`.

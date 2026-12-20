@@ -20,6 +20,6 @@ Convertir el diseño de Figma en una web real con HTML, CSS y JavaScript.
 5. Indicar en los comentarios qué se generó o mejoró con IA.
 
 ## Salidas en este proyecto
-- 6 páginas: `index`, `servicios`, `proyectos`, `caso-tienda-vilu`, `sobre-mi` y `contacto`.
+- 6 páginas: `index`, `servicios`, `proyectos`, `caso-tienda-vilu`, `nosotros` (antes `sobre-mi`) y `contacto`.
 - `css/estilos.css` y `js/main.js` (menú móvil, modo claro/oscuro, filtros, validación del formulario y año del footer).
 - Favicon e imagen Open Graph en `images/`.
