@@ -11,7 +11,7 @@ Este es el **proyecto con IA** del curso. El **proyecto a mano** es la tienda Vi
 | Qué | Enlace |
 | --- | --- |
 | Diseño visual en Figma (PEC 3) | [PEC 3 · Diseño visual](https://www.figma.com/design/2rlfcAB2Umkc2s6v5y5Ieh?node-id=25-253) |
-| Wireframe en Figma (PEC 2) | [Wireframes](https://www.figma.com/design/2rlfcAB2Umkc2s6v5y5Ieh?node-id=0-1) |
+| Wireframe en Figma (PEC 2) | [Wireframes](https://www.figma.com/design/2rlfcAB2Umkc2s6v5y5Ieh/PEC-3-%C2%B7-Wireframe-portfolio--proyecto-con-IA--%C2%B7-Carlos-Bedoya?node-id=25-253&p=f&t=tJvBYwqpttOnuFhk-0) |
 | Repositorio en GitHub | [bedoyacloud/portfolio-ia-pec6](https://github.com/bedoyacloud/portfolio-ia-pec6) |
 | Web publicada | [creatuapp.es](https://creatuapp.es) |
 
